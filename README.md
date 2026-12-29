@@ -1,8 +1,12 @@
 ﻿# Pepper Theory
 
-Full-Service Brand & Technology Agency website built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS 4**, **GSAP**, and **Three.js**.
+Full-Service Brand & Technology Agency platform built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Tailwind CSS 4**, **GSAP**, and **Three.js**.
 
 > **We make brands impossible to ignore.**
+
+- **Production:** [https://peppertheory.vercel.app](https://peppertheory.vercel.app)
+- **Repository:** [https://github.com/OmRaj-NCE/peppertheory](https://github.com/OmRaj-NCE/peppertheory)
+- **Key Features:** 20 dedicated industry playbooks, 12 service pages, Signature Interactive Quotation Studio (`/quotation` & `/quotation/[industry]` with `₹20k / ₹30k 3-mo min ₹90k / ₹45k` tiers + add-ons + print/PDF export + shareable quote links), optical liquid-glass homepage, WhatsApp & optional Supabase/Resend enquiry pipelines, and 6 commercial/legal policy pages.
 
 ## Quick Start
 
@@ -11,9 +15,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
-
-## Verification Commands
+## Verification
 
 ```bash
 npm run typecheck
@@ -21,6 +23,4 @@ npm run lint
 npm run build
 ```
 
-## Notes on Large Video Masters
-
-Three high-bitrate master videos (`villa.mp4` 233 MB, `restuarant.mp4` 78 MB, and `cafe edit.mp4` 73 MB) and root-level original media duplicates are excluded from Git via `.gitignore` so the repository stays fast and within GitHub's 100 MB single-file limit. Originals remain preserved locally; see `BUILD-STATUS.md` for non-destructive `ffmpeg` web compression commands and `.env.example` for optional Supabase/Resend setup.
+See `PRODUCTION-RELEASE.md`, `BUILD-STATUS.md`, `INDUSTRY-IMPLEMENTATION-PLAN.md`, `INDUSTRY-ASSET-MAP.md`, and `QUOTATION-SYSTEM-STATUS.md` for full architecture and release details.

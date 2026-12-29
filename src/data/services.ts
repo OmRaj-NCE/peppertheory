@@ -734,6 +734,226 @@ export const SERVICES: ServiceData[] = [
       { label: "SEO & Google Growth", href: "/services/seo-growth" },
     ],
   },
+  {
+    slug: "local-seo",
+    number: "09",
+    name: "Local SEO",
+    division: "Growth & Marketing",
+    theme: "seo-dark",
+    accentHex: "#C7F36B",
+    metaTitle: "Local SEO & Google Business Profile Optimisation in Patna",
+    metaDescription:
+      "Google Business Profile optimisation, local landing structure, citation consistency, and practical local search visibility for clinics, showrooms, cafés, and service businesses.",
+    heroHeadline: "Own the search results right in your own",
+    heroAccent: "neighbourhood.",
+    heroSubcopy:
+      "Most real-world enquiries happen within a few kilometres. We strengthen your Google Business Profile, location signals, and local service pages so nearby buyers find accurate details fast.",
+    problemTitle: "Why local businesses lose nearby searches",
+    problemBody:
+      "Outdated hours, wrong categories, incomplete service listings, and thin location pages make Google hesitate to show your business when nearby customers actively search.",
+    problemPoints: [
+      "Unverified or half-completed Google Business Profiles",
+      "Inconsistent phone numbers, addresses, or opening hours across the web",
+      "No clear service-plus-location page structure on your website",
+      "Unanswered reviews leaving prospective local customers unsure",
+    ],
+    deliverables: [
+      { title: "Google Business Profile Optimisation", detail: "Primary/secondary categories, services, accurate hours, descriptions, and photo guidance." },
+      { title: "Local Service Page Architecture", detail: "Clean, helpful pages answering what you offer in your service area — zero keyword stuffing." },
+      { title: "NAP Consistency Audit", detail: "Ensuring Name, Address, and Phone details match accurately across core listings." },
+      { title: "Review Response Strategy", detail: "Calm, professional response frameworks strengthening trust with future searchers." },
+      { title: "Local Visibility Reporting", detail: "Tracking map calls, direction taps, profile interactions, and local query themes." },
+    ],
+    benefits: [
+      "Stronger accuracy and trust on Google Maps and local search",
+      "Better alignment with nearby ready-to-visit buyers",
+      "Practical improvements compounding steadily over months",
+    ],
+    processSteps: [
+      { step: "01 Profile Audit", detail: "Check categories, accuracy, hours, photos, and local visibility gaps." },
+      { step: "02 Clean-Up", detail: "Fix NAP inconsistencies and refine service listings." },
+      { step: "03 Content Signals", detail: "Align website pages and monthly updates with real local queries." },
+      { step: "04 Monitor", detail: "Track calls, directions, and search impressions transparently." },
+    ],
+    noteBanner: {
+      title: "No Fake Map Tricks or Ranking Guarantees",
+      body: "Pepper Theory never creates fake reviews or promises #1 Map Pack positions. We focus on accurate business signals, helpful local pages, and sustainable visibility.",
+    },
+    relatedIndustries: [
+      { label: "Clinics", href: "/industries/clinics" },
+      { label: "Cafés & Restaurants", href: "/industries/cafes-restaurants" },
+      { label: "Real Estate", href: "/industries/real-estate" },
+      { label: "Jewellery", href: "/industries/jewellery" },
+    ],
+    relatedServices: [
+      { label: "SEO & Google Growth", href: "/services/seo-growth" },
+      { label: "Web Development", href: "/services/web-development" },
+      { label: "CRM & Automation", href: "/services/crm-automation" },
+    ],
+  },
+  {
+    slug: "branding",
+    number: "10",
+    name: "Branding",
+    division: "Digital Experiences",
+    theme: "ugc-punch",
+    accentHex: "#FF7357",
+    metaTitle: "Brand Identity Design & Visual Direction Agency",
+    metaDescription:
+      "Strategic brand identity systems, logo refinement, colour palettes, typography pairing, tone of voice, and cohesive digital design kits.",
+    heroHeadline: "Look unmistakably like yourself on every",
+    heroAccent: "screen.",
+    heroSubcopy:
+      "A logo alone cannot carry a business. We craft complete visual identities — colour discipline, expressive typography, design templates, and clear voice — so customers recognise you instantly.",
+    problemTitle: "Why inconsistent visuals force businesses to compete on price",
+    problemBody:
+      "When your website, Instagram grid, brochure, and WhatsApp deck all look like different companies, buyers subconsciously assume you are smaller and less reliable than you really are.",
+    problemPoints: [
+      "Mismatched fonts and clashing colours across every post and page",
+      "Generic logo templates that blur into every local competitor",
+      "No reusable template system forcing teams to start from scratch",
+      "Unclear brand voice sounding stiff on web and noisy on social",
+    ],
+    deliverables: [
+      { title: "Positioning & Brand Essence", detail: "Clarifying who you serve, what you stand for, and how you sound." },
+      { title: "Logo Suite & Marks", detail: "Primary, stacked, dark/light, and compact icon variants ready for web and print." },
+      { title: "Colour & Typography System", detail: "Curated foundations, expressive accents, and readable pairing rules." },
+      { title: "Social & Deck Templates", detail: "Editable master templates keeping everyday marketing cohesive." },
+      { title: "Brand Usage Guide", detail: "Simple one-document handbook so teams stay consistent without guesswork." },
+    ],
+    benefits: [
+      "Immediate visual credibility across website, social, and sales decks",
+      "Faster ongoing content creation through reusable master templates",
+      "Memorable distinction in crowded local and online categories",
+    ],
+    processSteps: [
+      { step: "01 Discovery", detail: "Align on audience perception, category clichés, and brand ambition." },
+      { step: "02 Direction", detail: "Explore visual mood, typography contrast, and colour personality." },
+      { step: "03 System Build", detail: "Craft marks, guidelines, and real-world digital mockups." },
+      { step: "04 Handoff", detail: "Deliver organised editable assets ready for web, social, and print." },
+    ],
+    relatedIndustries: [
+      { label: "Jewellery", href: "/industries/jewellery" },
+      { label: "Clothing & Fashion", href: "/industries/fashion" },
+      { label: "Interior Design", href: "/industries/interior-design" },
+      { label: "Doctors", href: "/industries/doctors" },
+    ],
+    relatedServices: [
+      { label: "Web Development", href: "/services/web-development" },
+      { label: "Content Strategy", href: "/services/content-strategy" },
+      { label: "Social Media Management", href: "/services/social-media-management" },
+    ],
+  },
+  {
+    slug: "content-strategy",
+    number: "11",
+    name: "Content Strategy",
+    division: "Content & Production",
+    theme: "web-editorial",
+    accentHex: "#5265F5",
+    metaTitle: "Content Strategy & Editorial Planning for Brands",
+    metaDescription:
+      "Audience-led content pillars, monthly calendars, reel hook scripting, campaign themes, and editorial direction aligned to business goals.",
+    heroHeadline: "Stop guessing what to post next",
+    heroAccent: "Monday.",
+    heroSubcopy:
+      "Good production fails when it shoots the wrong message. We build structured content pillars, repeatable formats, reel hooks, and seasonal campaign calendars tied to real customer curiosity.",
+    problemTitle: "Why random content drains time without building demand",
+    problemBody:
+      "Chasing random trends without knowing what your buyers actually hesitate over creates frantic work and flat enquiries.",
+    problemPoints: [
+      "Last-minute ideas decided the morning a post is due",
+      "Content disconnected from real sales objections and FAQs",
+      "No clear balance between education, proof, personality, and offers",
+      "Zero advance planning for festive or peak-season launches",
+    ],
+    deliverables: [
+      { title: "Content Pillar Architecture", detail: "3–5 focused themes covering education, craft proof, brand voice, and action." },
+      { title: "Monthly Editorial Calendar", detail: "Clear publishing rhythm mapped across posts, reels, carousels, and campaigns." },
+      { title: "Reel Hook & Script Outlines", detail: "Sharp opening angles and talking-point prompts making filming effortless." },
+      { title: "Campaign Theme Direction", detail: "Cohesive concepts for launches, festivals, admissions, or seasonal offers." },
+      { title: "Format Review & Iteration", detail: "Monthly learning notes identifying what holds attention and merits repeating." },
+    ],
+    benefits: [
+      "Calm, predictable publishing instead of daily creative panic",
+      "Better alignment between content, SEO intent, and sales conversations",
+      "Higher shooting efficiency through batched script planning",
+    ],
+    processSteps: [
+      { step: "01 Audience Questions", detail: "Collect real buyer objections, FAQs, and seasonal triggers." },
+      { step: "02 Pillar Design", detail: "Assign repeatable formats suited to your team's real capacity." },
+      { step: "03 Calendar & Scripts", detail: "Build monthly topics, hooks, and clear visual cues." },
+      { step: "04 Refine", detail: "Adjust next month's mix based on saves, retention, and enquiries." },
+    ],
+    relatedIndustries: [
+      { label: "Hospitals", href: "/industries/hospitals" },
+      { label: "Doctors", href: "/industries/doctors" },
+      { label: "Clothing & Fashion", href: "/industries/fashion" },
+      { label: "Cafés & Restaurants", href: "/industries/cafes-restaurants" },
+    ],
+    relatedServices: [
+      { label: "Social Media Management", href: "/services/social-media-management" },
+      { label: "Video Production", href: "/services/video-production" },
+      { label: "Branding", href: "/services/branding" },
+    ],
+  },
+  {
+    slug: "lead-generation-systems",
+    number: "12",
+    name: "Lead Generation Systems",
+    division: "Automation & Systems",
+    theme: "crm-systems",
+    accentHex: "#FF7357",
+    metaTitle: "Lead Generation Systems — Funnels, Landing Pages & Routing",
+    metaDescription:
+      "End-to-end enquiry systems connecting campaign creative, focused landing pages, validated forms, WhatsApp routing, and CRM follow-ups.",
+    heroHeadline: "Connect attention directly to organised",
+    heroAccent: "enquiries.",
+    heroSubcopy:
+      "Running ads without a landing page or follow-up process wastes spend. We build connected enquiry systems combining message-matched pages, smart forms, WhatsApp handoffs, and CRM tracking.",
+    problemTitle: "Why marketing campaigns break between click and reply",
+    problemBody:
+      "A sharp ad only earns a click. What happens in the next 30 seconds — page speed, message clarity, form friction, and team alert speed — decides whether a real conversation starts.",
+    problemPoints: [
+      "Sending paid traffic to cluttered general homepages",
+      "Long, intimidating forms that kill mobile completion",
+      "Enquiries sitting unseen in spreadsheets or personal inboxes",
+      "No tracking revealing which campaign sparked real conversations",
+    ],
+    deliverables: [
+      { title: "Focused Landing Pages", detail: "Fast, single-goal campaign pages matching the exact promise of your ad or reel." },
+      { title: "Validated Enquiry Forms", detail: "Clean client + server validated intake with spam protection and privacy notes." },
+      { title: "Pre-Filled WhatsApp Handoffs", detail: "Context-rich WhatsApp flows capturing service, industry, or project intent." },
+      { title: "Lead Routing & CRM Pipeline", detail: "Instant team alerts and clear follow-up stages from New → Contacted → Outcome." },
+      { title: "Conversion Event Readiness", detail: "Structured tracking hooks preparing your campaigns for transparent review." },
+    ],
+    benefits: [
+      "Less leakage between marketing curiosity and sales conversations",
+      "Faster, better-informed replies by your sales or reception team",
+      "Clearer visibility into what actually drives enquiries",
+    ],
+    processSteps: [
+      { step: "01 Funnel Audit", detail: "Map current traffic sources, drop-off points, and response times." },
+      { step: "02 Build System", detail: "Create landing page, validated form, and WhatsApp routing." },
+      { step: "03 Connect Tracking", detail: "Link notifications, pipeline stages, and basic event hooks." },
+      { step: "04 Test End-to-End", detail: "Submit test enquiries across mobile and desktop before launch." },
+    ],
+    noteBanner: {
+      title: "Clear Scope & Ad Spend Separation",
+      body: "System architecture covers pages, forms, routing, and tracking. Paid media budgets and third-party CRM/WhatsApp API subscriptions remain separate — no guaranteed lead volumes are promised.",
+    },
+    relatedIndustries: [
+      { label: "Real Estate", href: "/industries/real-estate" },
+      { label: "Education", href: "/industries/education" },
+      { label: "Construction", href: "/industries/construction-contractors" },
+      { label: "Professional Services", href: "/industries/professional-services" },
+    ],
+    relatedServices: [
+      { label: "CRM & Automation", href: "/services/crm-automation" },
+      { label: "Performance Marketing", href: "/services/performance-marketing" },
+      { label: "Web Development", href: "/services/web-development" },
+    ],
+  },
 ];
 
 export function getServiceBySlug(slug: string): ServiceData | undefined {

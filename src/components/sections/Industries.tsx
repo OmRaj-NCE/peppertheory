@@ -19,14 +19,32 @@ export function Industries() {
       className="relative overflow-hidden bg-[#F5F0E8] py-18 sm:py-24 lg:py-28 scroll-mt-24"
     >
       <div className="pt-container">
-        <SectionHeading
-          eyebrow="Connected Solutions by Sector"
-          headline="Built for how different businesses actually"
-          editorialAccent="grow."
-          description="We don't drop identical service lists onto every industry. Explore how creative, web, search, and automation adapt to each sector's real customer journey."
-          tone="light"
-          accentColor="blue"
-        />
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+          <SectionHeading
+            eyebrow="Connected Solutions by Sector"
+            headline="Built for how different businesses actually"
+            editorialAccent="grow."
+            description="We don't drop identical service lists onto every industry. Explore 20 dedicated sector playbooks, transparent monthly retainers, and our interactive quotation studio."
+            tone="light"
+            accentColor="blue"
+          />
+          <div className="flex flex-wrap gap-2.5 self-start lg:self-end shrink-0">
+            <Link
+              href="/industries"
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#17151D]/20 px-4 py-2.5 font-display text-xs font-semibold uppercase tracking-[0.11em] text-[#17151D] transition-colors hover:bg-[#17151D] hover:text-[#F5F0E8]"
+            >
+              All 20 Industries
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+            <Link
+              href="/quotation"
+              className="inline-flex items-center gap-1.5 rounded-full bg-[#FF7357] px-4 py-2.5 font-display text-xs font-semibold uppercase tracking-[0.11em] text-[#17151D] transition-colors hover:bg-[#ff856c]"
+            >
+              Quotation Studio
+              <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
 
         <div className="mt-14 grid gap-8 lg:grid-cols-12">
           {/* Interactive Selector List */}
