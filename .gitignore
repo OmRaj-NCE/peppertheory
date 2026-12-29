@@ -1,0 +1,45 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# Production & testing
+/build
+/coverage
+
+# Debug & logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Env files
+.env
+.env*.local
+
+# OS & editor
+.DS_Store
+*.pem
+Thumbs.db
+*.tsbuildinfo
+
+# Raw root-level media duplicates (originals preserved locally; web copies live in public/assets/)
+/*.mp4
+/Logo.png
+/logo-dark.png
+/logo-white.png
+/Pepper Theory Brand Identity Board.png
+
+# Oversized video masters exceeding/approaching GitHub's 100 MB file limit
+# (Preserved locally — host via CDN/LFS or push compressed web encodes)
+/public/assets/videos/villa.mp4
+/public/assets/videos/restuarant.mp4
+/public/assets/videos/cafe edit.mp4
+
+# Note: Brand logos, favicon, preloaders, Founder-Intro.mp4, Edit.mp4,
+# cafe_glowup_reel.mp4, website GSAP.mp4, and scroll-story frames remain tracked.
