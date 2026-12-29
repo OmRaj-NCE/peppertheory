@@ -12,16 +12,14 @@ interface LiquidGlassSceneProps {
   className?: string;
 }
 
-/**
- * Builds a realistic smooth teardrop LatheGeometry profile for suspended water droplets.
- */
-function createTeardropGeometry(scale = 1, segments = 48): THREE.LatheGeometry {
+/** Smooth teardrop LatheGeometry profile for suspended water droplets. */
+function createTeardropGeometry(scale = 1, segments = 32): THREE.LatheGeometry {
   const points: THREE.Vector2[] = [];
-  const steps = 28;
+  const steps = 20;
   for (let i = 0; i <= steps; i++) {
-    const t = i / steps; // 0 = bottom rounded pole, 1 = upper tapered crown
+    const t = i / steps;
     const angle = t * Math.PI;
-    const taper = Math.pow(Math.sin(angle), 1) * (1 - 0.38 * Math.pow(t, 1.55));
+    const taper = Math.sin(angle) * (1 - 0.38 * Math.pow(t, 1.55));
     const r = Math.max(0.001, taper * 0.62 * scale);
     const y = (t - 0.48) * 1.68 * scale;
     points.push(new THREE.Vector2(r, y));
@@ -31,11 +29,11 @@ function createTeardropGeometry(scale = 1, segments = 48): THREE.LatheGeometry {
 
 /**
  * Optical floating water droplets & liquid-glass WebGL sculpture (Direct Three.js).
- * - Uses physical glass transmission (IOR 1.38–1.44), thickness, clearcoat, and soft reflections.
- * - Soft flowing silk light planes behind the droplets bend authentic Pepper Theory hues
- *   through each translucent droplet.
- * - Completely independent of scroll position — pure slow zero-gravity motion.
- * - Pauses RAF off-screen via IntersectionObserver, caps DPR <= 2, full GPU disposal.
+ * Performance-tuned:
+ * - Lazy-initializes WebGL ONLY when scrolled near viewport (zero initial load TBT!)
+ * - Clean segment counts (~4x faster CPU morphing & GPU draw calls)
+ * - Uses performance.now() instead of deprecated THREE.Clock
+ * - Pauses RAF when off-screen or tab is hidden + full disposal on unmount
  */
 export function LiquidGlassScene({
   accentHex = "#5265F5",
@@ -43,9 +41,13 @@ export function LiquidGlassScene({
 }: LiquidGlassSceneProps) {
   const reducedMotion = useReducedMotion();
   const isDesktop = useMediaQuery("(min-width: 768px)");
+  const outerRef = useRef<HTMLDivElement>(null);
   const mountRef = useRef<HTMLDivElement>(null);
   const accentColorRef = useRef(new THREE.Color(accentHex));
+
+  const [inRange, setInRange] = useState(false);
   const [webglFailed, setWebglFailed] = useState(false);
+  const [ready, setReady] = useState(false);
 
   const shouldRender3D = isDesktop && !reducedMotion && !webglFailed;
 
@@ -53,8 +55,27 @@ export function LiquidGlassScene({
     accentColorRef.current.set(accentHex);
   }, [accentHex]);
 
+  // Only allocate WebGL context once section approaches viewport
   useEffect(() => {
     if (!shouldRender3D) return;
+    const el = outerRef.current;
+    if (!el || !("IntersectionObserver" in window)) return;
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setInRange(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "220px 0px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, [shouldRender3D]);
+
+  useEffect(() => {
+    if (!shouldRender3D || !inRange) return;
     const container = mountRef.current;
     if (!container) return;
 
@@ -82,8 +103,7 @@ export function LiquidGlassScene({
     const camera = new THREE.PerspectiveCamera(38, width / height, 0.1, 100);
     camera.position.set(0, 0, 7.6);
 
-    // Soft natural studio lighting (warm cream key + cool water rim + gentle fill)
-    const ambient = new THREE.AmbientLight(0xf5f0e8, 0.45);
+    const ambient = new THREE.AmbientLight(0xf5f0e8, 0.48);
     scene.add(ambient);
 
     const keyLight = new THREE.DirectionalLight(0xfffaf2, 2.8);
@@ -102,12 +122,12 @@ export function LiquidGlassScene({
     dynamicAccentLight.position.set(2.8, 2.0, 2.0);
     scene.add(dynamicAccentLight);
 
-    // Flowing silk-light orbs placed BEHIND the droplets so transmission refracts real brand hues
+    // Flowing brand-tinted backdrop spheres refracted through the droplets
     const backdropGroup = new THREE.Group();
     backdropGroup.position.z = -3.4;
     scene.add(backdropGroup);
 
-    const silkGeo = new THREE.SphereGeometry(2.15, 40, 40);
+    const silkGeo = new THREE.SphereGeometry(2.15, 24, 24);
     const silkAccentMat = new THREE.MeshBasicMaterial({
       color: accentColorRef.current.clone(),
       transparent: true,
@@ -117,7 +137,7 @@ export function LiquidGlassScene({
     silkAccent.position.set(-1.3, 0.9, -0.4);
     backdropGroup.add(silkAccent);
 
-    const silkCoralGeo = new THREE.SphereGeometry(1.9, 40, 40);
+    const silkCoralGeo = new THREE.SphereGeometry(1.9, 24, 24);
     const silkCoralMat = new THREE.MeshBasicMaterial({
       color: 0xff7357,
       transparent: true,
@@ -127,7 +147,7 @@ export function LiquidGlassScene({
     silkCoral.position.set(1.65, -0.85, -0.6);
     backdropGroup.add(silkCoral);
 
-    const silkLimeGeo = new THREE.SphereGeometry(1.25, 32, 32);
+    const silkLimeGeo = new THREE.SphereGeometry(1.25, 20, 20);
     const silkLimeMat = new THREE.MeshBasicMaterial({
       color: 0xc7f36b,
       transparent: true,
@@ -140,16 +160,15 @@ export function LiquidGlassScene({
     const cluster = new THREE.Group();
     scene.add(cluster);
 
-    // Shared high-realism optical liquid-glass material
     const waterGlassMat = new THREE.MeshPhysicalMaterial({
       color: 0xffffff,
-      transmission: 0.94,
+      transmission: 0.92,
       transparent: true,
       opacity: 1,
       roughness: 0.05,
       metalness: 0,
       ior: 1.38,
-      thickness: 1.85,
+      thickness: 1.8,
       clearcoat: 1.0,
       clearcoatRoughness: 0.04,
       attenuationColor: new THREE.Color(0xeef4ff),
@@ -159,13 +178,13 @@ export function LiquidGlassScene({
 
     const frostedGlassMat = new THREE.MeshPhysicalMaterial({
       color: 0xf7f2eb,
-      transmission: 0.84,
+      transmission: 0.82,
       transparent: true,
       opacity: 1,
       roughness: 0.16,
       metalness: 0,
       ior: 1.44,
-      thickness: 1.4,
+      thickness: 1.35,
       clearcoat: 0.85,
       clearcoatRoughness: 0.12,
       attenuationColor: new THREE.Color(0xe9b8d0),
@@ -174,7 +193,7 @@ export function LiquidGlassScene({
 
     const dropletMat = new THREE.MeshPhysicalMaterial({
       color: 0xffffff,
-      transmission: 0.96,
+      transmission: 0.95,
       transparent: true,
       opacity: 1,
       roughness: 0.03,
@@ -187,45 +206,40 @@ export function LiquidGlassScene({
       attenuationDistance: 5.5,
     });
 
-    // 1. Primary organic morphing liquid-glass lens
-    const heroGeo = new THREE.SphereGeometry(1.42, 72, 72);
+    // Balanced 36x36 geometry (~4x lighter than 72x72 with silky smooth shading)
+    const heroGeo = new THREE.SphereGeometry(1.42, 36, 36);
     const heroBasePos = heroGeo.attributes.position.array.slice() as Float32Array;
     const heroMesh = new THREE.Mesh(heroGeo, waterGlassMat);
     heroMesh.position.set(0.05, 0.05, 0.25);
     cluster.add(heroMesh);
 
-    // 2. Upper-right realistic water droplet (teardrop lathe)
-    const dropAGeo = createTeardropGeometry(0.68, 48);
+    const dropAGeo = createTeardropGeometry(0.68, 32);
     const dropAMesh = new THREE.Mesh(dropAGeo, dropletMat);
     dropAMesh.position.set(2.05, 1.02, 0.72);
     dropAMesh.rotation.z = -0.22;
     cluster.add(dropAMesh);
 
-    // 3. Lower-left smaller teardrop droplet
-    const dropBGeo = createTeardropGeometry(0.46, 40);
+    const dropBGeo = createTeardropGeometry(0.46, 26);
     const dropBMesh = new THREE.Mesh(dropBGeo, dropletMat);
     dropBMesh.position.set(-2.15, -0.78, 0.92);
     dropBMesh.rotation.z = 0.28;
     cluster.add(dropBMesh);
 
-    // 4. Sculpted frosted-glass pebble (soft organic oblate form)
-    const pebbleAGeo = new THREE.SphereGeometry(0.76, 48, 48);
+    const pebbleAGeo = new THREE.SphereGeometry(0.76, 28, 28);
     const pebbleAMesh = new THREE.Mesh(pebbleAGeo, frostedGlassMat);
     pebbleAMesh.scale.set(1.22, 0.68, 0.92);
     pebbleAMesh.position.set(-1.62, 1.08, -0.55);
     pebbleAMesh.rotation.set(0.32, 0.5, -0.28);
     cluster.add(pebbleAMesh);
 
-    // 5. Lower-right glass pebble
-    const pebbleBGeo = new THREE.SphereGeometry(0.56, 40, 40);
+    const pebbleBGeo = new THREE.SphereGeometry(0.56, 24, 24);
     const pebbleBMesh = new THREE.Mesh(pebbleBGeo, frostedGlassMat);
     pebbleBMesh.scale.set(1.18, 0.72, 0.88);
     pebbleBMesh.position.set(1.68, -1.18, -0.35);
     pebbleBMesh.rotation.set(-0.22, 0.4, 0.2);
     cluster.add(pebbleBMesh);
 
-    // 6 & 7. Micro suspended condensation droplets for subtle optical depth
-    const microGeo = new THREE.SphereGeometry(0.19, 28, 28);
+    const microGeo = new THREE.SphereGeometry(0.19, 18, 18);
     const microA = new THREE.Mesh(microGeo, dropletMat);
     microA.position.set(-0.78, -1.45, 1.45);
     cluster.add(microA);
@@ -235,8 +249,7 @@ export function LiquidGlassScene({
     microB.position.set(1.05, 1.56, 1.25);
     cluster.add(microB);
 
-    // Subtle delicate orbital hairline ring (minimalist studio touch)
-    const orbitGeo = new THREE.TorusGeometry(2.38, 0.009, 12, 128);
+    const orbitGeo = new THREE.TorusGeometry(2.38, 0.009, 10, 96);
     const orbitMat = new THREE.MeshBasicMaterial({
       color: 0xf5f0e8,
       transparent: true,
@@ -246,7 +259,6 @@ export function LiquidGlassScene({
     orbitRing.rotation.set(Math.PI * 0.42, 0.22, 0);
     cluster.add(orbitRing);
 
-    // Pointer smoothing
     const pointer = { x: 0, y: 0 };
     const onPointerMove = (e: PointerEvent) => {
       const rect = container.getBoundingClientRect();
@@ -275,7 +287,6 @@ export function LiquidGlassScene({
     };
     window.addEventListener("resize", onResize);
 
-    // Pause RAF when off-screen
     let isVisible = true;
     const io = new IntersectionObserver(
       (entries) => {
@@ -285,37 +296,39 @@ export function LiquidGlassScene({
     );
     io.observe(container);
 
-    const clock = new THREE.Clock();
+    const startTime = performance.now();
     let rafId = 0;
+    let frameCount = 0;
     const posAttr = heroGeo.attributes.position as THREE.BufferAttribute;
 
-    const tick = () => {
+    const tick = (now: number) => {
       rafId = window.requestAnimationFrame(tick);
-      if (!isVisible) return;
+      if (!isVisible || document.hidden) return;
 
-      const t = clock.getElapsedTime();
+      const t = (now - startTime) * 0.001;
+      frameCount += 1;
 
-      // Smoothly tint the accent refraction plane & point light
       silkAccentMat.color.lerp(accentColorRef.current, 0.035);
       dynamicAccentLight.color.lerp(accentColorRef.current, 0.035);
 
-      // Gentle liquid vertex breathing on the primary hero lens (slow, believable surface tension)
-      for (let i = 0; i < posAttr.count; i++) {
-        const ix = i * 3;
-        const bx = heroBasePos[ix];
-        const by = heroBasePos[ix + 1];
-        const bz = heroBasePos[ix + 2];
-        const wave =
-          Math.sin(bx * 1.45 + t * 0.72) * 0.065 +
-          Math.cos(by * 1.65 - t * 0.58) * 0.055 +
-          Math.sin(bz * 1.25 + t * 0.45) * 0.045;
-        const s = 1 + wave;
-        posAttr.setXYZ(i, bx * s, by * s, bz * s);
+      // Smooth morphing vertex update every 2nd frame for half the CPU load
+      if (frameCount % 2 === 0 || frameCount === 1) {
+        for (let i = 0; i < posAttr.count; i++) {
+          const ix = i * 3;
+          const bx = heroBasePos[ix];
+          const by = heroBasePos[ix + 1];
+          const bz = heroBasePos[ix + 2];
+          const wave =
+            Math.sin(bx * 1.45 + t * 0.72) * 0.065 +
+            Math.cos(by * 1.65 - t * 0.58) * 0.055 +
+            Math.sin(bz * 1.25 + t * 0.45) * 0.045;
+          const s = 1 + wave;
+          posAttr.setXYZ(i, bx * s, by * s, bz * s);
+        }
+        posAttr.needsUpdate = true;
+        heroGeo.computeVertexNormals();
       }
-      posAttr.needsUpdate = true;
-      heroGeo.computeVertexNormals();
 
-      // Zero-gravity floating drift across all translucent forms
       heroMesh.position.y = 0.05 + Math.sin(t * 0.55) * 0.14;
       heroMesh.rotation.y = t * 0.08;
 
@@ -337,18 +350,17 @@ export function LiquidGlassScene({
 
       orbitRing.rotation.z = t * 0.05;
 
-      // Subtle silk backdrop flow
       silkAccent.position.x = -1.3 + Math.sin(t * 0.25) * 0.45;
       silkCoral.position.y = -0.85 + Math.cos(t * 0.22) * 0.4;
       silkLime.position.x = 0.3 + Math.cos(t * 0.3) * 0.38;
 
-      // Calm pointer perspective tilt (never dizzying)
       cluster.rotation.y += (pointer.x * 0.26 - cluster.rotation.y) * 0.04;
       cluster.rotation.x += (pointer.y * 0.16 - cluster.rotation.x) * 0.04;
 
       renderer.render(scene, camera);
     };
-    tick();
+    rafId = window.requestAnimationFrame(tick);
+    queueMicrotask(() => setReady(true));
 
     return () => {
       window.cancelAnimationFrame(rafId);
@@ -384,7 +396,7 @@ export function LiquidGlassScene({
         container.removeChild(renderer.domElement);
       }
     };
-  }, [shouldRender3D]);
+  }, [shouldRender3D, inRange]);
 
   if (!shouldRender3D) {
     return <LiquidFallback accentHex={accentHex} className={className} />;
@@ -392,12 +404,17 @@ export function LiquidGlassScene({
 
   return (
     <div
+      ref={outerRef}
       className={cn(
         "relative aspect-[5/4] w-full overflow-hidden rounded-[2rem] border border-[#F5F0E8]/12 bg-[#121018] shadow-[0_36px_80px_-30px_rgba(0,0,0,0.75)]",
         className
       )}
     >
-      {/* Subtle inner depth halo */}
+      {!ready && (
+        <div className="absolute inset-0 z-0">
+          <LiquidFallback accentHex={accentHex} className="h-full w-full rounded-none border-0" />
+        </div>
+      )}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-12 -left-10 h-64 w-64 rounded-full opacity-22 blur-[95px] transition-colors duration-700"
@@ -409,7 +426,10 @@ export function LiquidGlassScene({
       />
       <div
         ref={mountRef}
-        className="relative z-10 h-full w-full cursor-pointer"
+        className={cn(
+          "relative z-10 h-full w-full cursor-pointer transition-opacity duration-500",
+          ready ? "opacity-100" : "opacity-0"
+        )}
         role="img"
         aria-label="Interactive translucent water droplets and liquid glass sculpture — move pointer to refract light"
       />

@@ -1,10 +1,11 @@
-import { ArrowDownRight, MessageCircle } from "lucide-react";
+import { ArrowDownRight, MessageCircle, Play } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { Button } from "@/components/ui/Button";
 import { HeroReveal } from "@/components/animation/HeroReveal";
 import { MagneticButton } from "@/components/animation/MagneticButton";
 import { ScrollParallax } from "@/components/animation/ScrollParallax";
 import { BrandSculptureLazy } from "@/components/three/BrandSculptureLazy";
+import { PreloaderReplayButton } from "@/components/animation/PreloaderReplayButton";
 
 export function Hero() {
   return (
@@ -77,6 +78,11 @@ export function Hero() {
                   <MessageCircle className="h-3.5 w-3.5 text-[#FF7357]" aria-hidden="true" />
                   WhatsApp {SITE_CONFIG.contact.whatsappDisplay}
                 </a>
+                <PreloaderReplayButton
+                  label="Watch Intro"
+                  icon={<Play className="h-3 w-3 fill-current" aria-hidden="true" />}
+                  className="border-transparent bg-transparent px-2 py-1 text-[0.7rem] text-[#17151D]/75 hover:bg-[#17151D]/[0.06] hover:text-[#17151D]"
+                />
               </div>
             </HeroReveal>
           </div>

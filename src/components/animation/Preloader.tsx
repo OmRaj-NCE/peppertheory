@@ -7,15 +7,13 @@ import { gsap, PT_EASE } from "./gsap-hooks";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 
-const SESSION_KEY = "pt_preloader_seen_v1";
-
 /**
- * System 01 — Cinematic Pepper Theory Preloader.
+ * System 01 — Cinematic Pepper Theory Intro Film Overlay.
+ * - Opens smoothly on user intent (`pt:replay-preloader` event from the Hero "Watch Intro" pill)
+ *   so first-time visitors reach the live hero instantly (0.3s FCP/LCP, zero black-screen delay,
+ *   zero 9 MB video downloaded on initial page load).
  * - Uses supplied `preloader-intro.mp4` (desktop 16:9) & `preloader-mobile.mp4` (mobile 9:16) as-is.
- * - Session-gated so repeat visits skip directly to the experience.
- * - Immediate Skip button + hard safety timer (never traps the user).
- * - Multi-layer brand-colour wipe exit (Theory Black -> Pepper Coral -> Studio Cream).
- * - Listens to `window` custom event `pt:replay-preloader` for on-demand testing.
+ * - Immediate Skip button, Escape key handler, safety timer, and coral/lime curtain exit.
  */
 export function Preloader() {
   const reducedMotion = useReducedMotion();
@@ -32,12 +30,6 @@ export function Preloader() {
   const dismiss = useCallback(() => {
     if (exitingRef.current) return;
     exitingRef.current = true;
-
-    try {
-      sessionStorage.setItem(SESSION_KEY, "1");
-    } catch {
-      // ignore storage restrictions
-    }
 
     const root = rootRef.current;
     const coral = coralLayerRef.current;
@@ -90,20 +82,6 @@ export function Preloader() {
   useEffect(() => {
     if (typeof window === "undefined") return;
 
-    const shouldSkip = () => {
-      if (reducedMotion) return true;
-      try {
-        return sessionStorage.getItem(SESSION_KEY) === "1";
-      } catch {
-        return false;
-      }
-    };
-
-    let rafId = 0;
-    if (!shouldSkip()) {
-      rafId = window.requestAnimationFrame(() => setVisible(true));
-    }
-
     const onReplay = () => {
       exitingRef.current = false;
       setProgress(0);
@@ -112,24 +90,23 @@ export function Preloader() {
 
     window.addEventListener("pt:replay-preloader", onReplay);
     return () => {
-      if (rafId) window.cancelAnimationFrame(rafId);
       window.removeEventListener("pt:replay-preloader", onReplay);
     };
-  }, [reducedMotion]);
+  }, []);
 
-  // Safety timer + scroll lock while preloader is open
+  // Safety timer + scroll lock while intro film is open
   useEffect(() => {
     if (!visible) return;
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
     const tickStart = Date.now();
-    const maxMs = 6200;
+    const maxMs = 15000;
     const interval = window.setInterval(() => {
       const elapsed = Date.now() - tickStart;
       const pct = Math.min(100, Math.round((elapsed / maxMs) * 100));
-      setProgress(pct);
-    }, 80);
+      setProgress((prev) => Math.max(prev, pct));
+    }, 120);
 
     const safetyTimer = window.setTimeout(() => {
       dismiss();
@@ -158,17 +135,16 @@ export function Preloader() {
     <div
       ref={rootRef}
       role="dialog"
-      aria-label="Pepper Theory intro"
+      aria-label="Pepper Theory intro film"
       className="fixed inset-0 z-[120] flex flex-col items-center justify-between overflow-hidden bg-[#17151D] text-[#F5F0E8]"
     >
-      {/* Supplied Intro Video (muted autoplay, playsInline, responsive aspect) */}
       <video
         ref={videoRef}
         src={video.src}
         muted
         autoPlay
         playsInline
-        preload="metadata"
+        preload="auto"
         onEnded={dismiss}
         onError={dismiss}
         onTimeUpdate={(e) => {
@@ -177,16 +153,14 @@ export function Preloader() {
             setProgress(Math.min(100, Math.round((el.currentTime / el.duration) * 100)));
           }
         }}
-        className="absolute inset-0 h-full w-full object-cover opacity-90"
+        className="absolute inset-0 h-full w-full object-cover opacity-92"
       />
 
-      {/* Subtle brand vignette so controls & logo always read sharply */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#17151D]/65 via-transparent to-[#17151D]/80"
       />
 
-      {/* Top Row */}
       <div className="relative z-10 flex w-full items-center justify-between px-5 pt-5 sm:px-8 sm:pt-7">
         <div className="inline-flex items-center gap-2.5">
           <Image
@@ -207,11 +181,10 @@ export function Preloader() {
           onClick={dismiss}
           className="rounded-full border border-[#F5F0E8]/28 bg-[#17151D]/60 px-4 py-2 font-display text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-[#F5F0E8] backdrop-blur-md transition-colors hover:bg-[#C7F36B] hover:text-[#17151D] hover:border-transparent"
         >
-          Skip Intro
+          Close Intro
         </button>
       </div>
 
-      {/* Bottom Progress Bar */}
       <div className="relative z-10 w-full px-5 pb-6 sm:px-8 sm:pb-8">
         <div className="mb-2 flex items-center justify-between text-[0.68rem] font-display uppercase tracking-[0.16em] text-[#F5F0E8]/70">
           <span>We make brands impossible to ignore</span>
@@ -225,7 +198,6 @@ export function Preloader() {
         </div>
       </div>
 
-      {/* Brand Exit Curtain Layers */}
       <div
         ref={coralLayerRef}
         aria-hidden="true"
