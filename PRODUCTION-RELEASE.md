@@ -58,7 +58,7 @@ Until Supabase or Resend env vars are configured on Vercel, both `/api/enquiry` 
 
 ## 4. Known Limitations & Remaining External Items
 
-1. **New industry videos not yet uploaded:** No `Real Estate 1`, `Doctor 1`, or `Hospital 1` clips were found in `public/assets/` during Stage 01 audit. Industry pages render clean styled compositions until media is added.
+1. **Newly wired industry videos:** `Doctor 1.mp4` (`4.09 MB`) is wired onto `/industries/doctors` and `Real Estate 1–5.mp4` are wired onto `/industries/real-estate` (all `preload="none"` click-to-load). Note `Real Estate 2.mp4` (`64.17 MB`) triggers GitHub's >50 MB advisory — optional compression recommended later. Other industries render crisp art-directed compositions until additional clips are supplied.
 2. **Three oversized local masters excluded from Git:** `villa.mp4` (233 MB), `restuarant.mp4` (78 MB), and `cafe edit.mp4` (73 MB) remain preserved locally. Compress via `ffmpeg` or host on CDN before enabling on production deployments.
 3. **Unverified contact channels remain hidden:** `peppertheoryagency@gmail.com` and `@peppertheoryagency` remain gated off until tested live.
 4. **Legal policy drafts:** Flagged for final legal/counsel review prior to commercial contracts.

@@ -1,7 +1,22 @@
 # PEPPER THEORY — Industry Asset Map
 
 > **Updated:** 2026-12-29  
-> **Audit note:** Recursive scan of `C:\Users\DELL\Downloads\PaperTheory\public\assets\` and project root confirmed **no newly uploaded industry videos** (such as `Real Estate 1`, `Doctor 1`, `Hospital 1`, etc.) exist in the repository yet. No original files were renamed, moved, overwritten, or deleted.
+> **Audit note:** 6 newly uploaded industry videos were discovered in `public/assets/videos/` right before the final push (`Doctor 1.mp4`, `Real Estate 1–5.mp4`). All 6 have been binary-inspected, pushed to GitHub (`5997fbf`), and wired with click-to-load `preload="none"` playback onto `/industries/doctors` and `/industries/real-estate`. No original files were renamed, moved, overwritten, or deleted.
+
+---
+
+## 0. Newly Discovered & Wired Industry Videos
+
+| Asset File (`public/assets/videos/...`) | Res / Ratio / Dur | Size | Git Status | Wired Route |
+| --- | --- | --- | --- | --- |
+| `Doctor 1.mp4` | 1080×1920 · 9:16 · 18.05s · 30fps | 4.09 MB | Tracked (`5997fbf`) | `/industries/doctors` (Hero player) |
+| `Real Estate 1.mp4` | 1080×1920 · 9:16 · 19.67s · 30fps | 29.58 MB | Tracked (`5997fbf`) | `/industries/real-estate` (Hero player) |
+| `Real Estate 2.mp4` | 1080×1920 · 9:16 · 38.34s · 30fps | 64.17 MB | Tracked (`5997fbf` · GitHub >50MB advisory) | `/industries/real-estate` (Gallery) |
+| `Real Estate 3.mp4` | 720×1280 · 9:16 · 9.29s · 30fps | 2.48 MB | Tracked (`5997fbf`) | `/industries/real-estate` (Gallery) |
+| `Real Estate 4.mp4` | 720×1280 · 9:16 · 6.80s · 30fps | 0.82 MB | Tracked (`5997fbf`) | `/industries/real-estate` (Gallery) |
+| `Real Estate 5.mp4` | 1080×1920 · 9:16 · 85.50s · 30fps | 21.90 MB | Tracked (`5997fbf`) | `/industries/real-estate` (Gallery) |
+
+> **Note:** Classifications are provisional based on filenames & aspect metadata; visually confirm each clip's contents before claiming any client relationship or project history.
 
 ---
 

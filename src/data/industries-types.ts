@@ -67,6 +67,12 @@ export interface IndustryCatalogItem {
     localOnlyNote?: string;
     aspect: "9/16" | "16/9";
   };
+  videoGallery?: Array<{
+    src: string;
+    title: string;
+    caption: string;
+    aspect: "9/16" | "16/9";
+  }>;
   complianceNote?: {
     title: string;
     body: string;

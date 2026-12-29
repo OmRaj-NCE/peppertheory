@@ -267,6 +267,12 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
     ],
     relatedIndustries: ["hospitals", "clinics", "beauty-wellness"],
     portfolioSlugs: [],
+    videoSample: {
+      src: "/assets/videos/Doctor%201.mp4",
+      title: "Doctor Video Sample",
+      caption: "Supplied 9:16 doctor reel (1080×1920 · 18.05s · 4.09 MB · click-to-load).",
+      aspect: "9/16",
+    },
     complianceNote: {
       title: "Dignified Medical Communication",
       body: "All doctor content prioritises ethical patient education — zero exaggerated before/after claims, zero guaranteed outcomes, and zero sensitive health data collected through marketing forms.",
@@ -486,12 +492,37 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
     relatedIndustries: ["interior-design", "construction-contractors", "hotels-banquet"],
     portfolioSlugs: ["walkthrough"],
     videoSample: {
-      src: "/assets/videos/villa.mp4",
-      title: "Villa Property Reel (Master)",
-      caption: "Local 9:16 property master (233 MB — click-to-load).",
-      localOnlyNote: "Local master preserved outside Git (>100 MB limit). Connect CDN/compressed web copy for production playback.",
+      src: "/assets/videos/Real%20Estate%201.mp4",
+      title: "Real Estate Reel 1",
+      caption: "Supplied 9:16 property reel (1080×1920 · 19.67s · click-to-load).",
       aspect: "9/16",
     },
+    videoGallery: [
+      {
+        src: "/assets/videos/Real%20Estate%202.mp4",
+        title: "Real Estate Reel 2",
+        caption: "1080×1920 · 38.3s · click-to-load",
+        aspect: "9/16",
+      },
+      {
+        src: "/assets/videos/Real%20Estate%203.mp4",
+        title: "Real Estate Reel 3",
+        caption: "720×1280 · 9.3s · click-to-load",
+        aspect: "9/16",
+      },
+      {
+        src: "/assets/videos/Real%20Estate%204.mp4",
+        title: "Real Estate Reel 4",
+        caption: "720×1280 · 6.8s · click-to-load",
+        aspect: "9/16",
+      },
+      {
+        src: "/assets/videos/Real%20Estate%205.mp4",
+        title: "Real Estate Reel 5",
+        caption: "1080×1920 · 85.5s · click-to-load",
+        aspect: "9/16",
+      },
+    ],
   },
   {
     slug: "interior-design",

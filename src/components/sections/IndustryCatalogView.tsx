@@ -385,6 +385,42 @@ export function IndustryCatalogView({ industry }: IndustryCatalogViewProps) {
         </section>
       )}
 
+      {/* Optional Supplied Video Reel Gallery (strictly click-to-load) */}
+      {industry.videoGallery && industry.videoGallery.length > 0 && (
+        <section className="bg-[#F5F0E8] py-16 sm:py-20">
+          <div className="pt-container">
+            <p className="eyebrow text-[#FF7357]">Supplied {industry.name} Video Samples</p>
+            <h2 className="mt-2 font-display text-2xl sm:text-3xl font-bold uppercase tracking-[-0.02em] text-[#17151D]">
+              More reels &amp; production cuts
+            </h2>
+            <p className="mt-2 text-xs text-[#524E5D]">
+              Click any preview to load — zero autoplay or wasted bandwidth on page load.
+            </p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {industry.videoGallery.map((vid) => (
+                <div
+                  key={vid.src}
+                  className="flex flex-col gap-2.5 rounded-[1.5rem] border border-[#17151D]/10 bg-[#EDE6DA]/75 p-3"
+                >
+                  <VideoPlayer
+                    src={vid.src}
+                    title={vid.title}
+                    aspect={vid.aspect}
+                    preload="none"
+                  />
+                  <div className="px-1">
+                    <p className="font-display text-xs font-bold uppercase text-[#17151D]">
+                      {vid.title}
+                    </p>
+                    <p className="text-[0.7rem] text-[#524E5D]">{vid.caption}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* 08 & 09 — Three Industry-Specific Package Cards & Comparison */}
       <section
         id="packages"
