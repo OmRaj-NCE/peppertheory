@@ -1,5 +1,10 @@
 import { PORTFOLIO_PROJECTS } from "@/data/projects";
 import { SITE_CONFIG } from "@/lib/site-config";
+import {
+  buildOrganizationJsonLd,
+  buildWebSiteJsonLd,
+  getCanonicalBase,
+} from "@/lib/seo";
 import { Hero } from "@/components/sections/Hero";
 import { Manifesto } from "@/components/sections/Manifesto";
 import { LiquidExperience } from "@/components/sections/LiquidExperience";
@@ -10,12 +15,14 @@ import { Process } from "@/components/sections/Process";
 import { Founders } from "@/components/sections/Founders";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 
+const CANONICAL_BASE = getCanonicalBase();
+
 const LOCAL_BUSINESS_JSONLD = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: SITE_CONFIG.name,
   description: SITE_CONFIG.description,
-  url: SITE_CONFIG.siteUrl,
+  url: CANONICAL_BASE,
   telephone: `+${SITE_CONFIG.contact.whatsappNumberRaw}`,
   areaServed: [
     { "@type": "City", name: SITE_CONFIG.location.city },
@@ -28,7 +35,16 @@ const LOCAL_BUSINESS_JSONLD = {
     addressRegion: SITE_CONFIG.location.state,
     addressCountry: "IN",
   },
-  logo: `${SITE_CONFIG.siteUrl}/assets/brand/logo-dark.png`,
+  logo: `${CANONICAL_BASE}/assets/brand/logo-dark.png`,
+};
+
+const HOME_GRAPH_JSONLD = {
+  "@context": "https://schema.org",
+  "@graph": [
+    buildOrganizationJsonLd(),
+    buildWebSiteJsonLd(),
+    LOCAL_BUSINESS_JSONLD,
+  ],
 };
 
 export default function HomePage() {
@@ -36,7 +52,7 @@ export default function HomePage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(LOCAL_BUSINESS_JSONLD) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_GRAPH_JSONLD) }}
       />
       {/* 01 — Cinematic Hero */}
       <Hero />

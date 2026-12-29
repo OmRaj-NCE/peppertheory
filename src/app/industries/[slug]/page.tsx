@@ -5,7 +5,7 @@ import {
   INDUSTRY_CATALOG,
 } from "@/data/industries-catalog";
 import { getIndustryBySlug, INDUSTRIES } from "@/data/industries";
-import { buildMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildMetadata, getCanonicalBase } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { IndustryCatalogView } from "@/components/sections/IndustryCatalogView";
 import { IndustryPageView } from "@/components/sections/IndustryPageView";
@@ -51,18 +51,28 @@ export default async function IndustryDetailPage({ params }: PageProps) {
   const catalog = getCatalogIndustryBySlug(slug);
 
   if (catalog) {
+    const base = getCanonicalBase();
     const jsonLd = {
       "@context": "https://schema.org",
-      "@type": "Service",
-      name: `${catalog.name} Digital Marketing & Growth Packages`,
-      description: catalog.metaDescription,
-      provider: {
-        "@type": "Organization",
-        name: SITE_CONFIG.name,
-        url: SITE_CONFIG.siteUrl,
-      },
-      areaServed: "IN",
-      url: `${SITE_CONFIG.siteUrl}/industries/${catalog.slug}`,
+      "@graph": [
+        buildBreadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Industries", path: "/industries" },
+          { name: catalog.name, path: `/industries/${catalog.slug}` },
+        ]),
+        {
+          "@type": "Service",
+          name: `${catalog.name} Digital Marketing & Growth Packages`,
+          description: catalog.metaDescription,
+          provider: {
+            "@type": "Organization",
+            name: SITE_CONFIG.name,
+            url: base,
+          },
+          areaServed: "IN",
+          url: `${base}/industries/${catalog.slug}`,
+        },
+      ],
     };
 
     return (

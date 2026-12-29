@@ -8,7 +8,7 @@ export const SITE_CONFIG = {
   tagline: "We make brands impossible to ignore.",
   description:
     "Pepper Theory is a full-service brand and technology agency in Patna, Bihar, combining creative production, web development, SEO, digital marketing, and automation for businesses across India.",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://peppertheory.in",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://peppertheory.vercel.app",
   location: {
     city: "Patna",
     state: "Bihar",

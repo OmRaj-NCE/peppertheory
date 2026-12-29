@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_CONFIG } from "@/lib/site-config";
+import { getCanonicalBase } from "@/lib/seo";
 import { SERVICES } from "@/data/services";
 import { INDUSTRY_CATALOG } from "@/data/industries-catalog";
 import { INDUSTRIES } from "@/data/industries";
@@ -7,7 +7,7 @@ import { PORTFOLIO_PROJECTS } from "@/data/projects";
 import { INSIGHTS } from "@/data/insights";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = SITE_CONFIG.siteUrl.replace(/\/$/, "");
+  const base = getCanonicalBase();
   const now = new Date();
 
   const staticRoutes: Array<{

@@ -339,6 +339,135 @@ export const INSIGHTS: InsightArticle[] = [
     relatedServiceHref: "/services/video-production",
     relatedServiceLabel: "Video Production",
   },
+  {
+    slug: "how-hospitals-improve-digital-visibility",
+    category: "Healthcare",
+    accentHex: "#5265F5",
+    title: "How Hospitals Can Improve Digital Visibility Ethically",
+    excerpt:
+      "Clear department architecture, accurate doctor profiles, local SEO hygiene, and calm educational content help families evaluate care with confidence.",
+    readTime: "5 min read",
+    intro:
+      "When families search for a hospital during a stressful moment, they look for accuracy, calm communication, and easy contact details — never loud promotional slogans.",
+    sections: [
+      {
+        heading: "Organise Departments and Timings Clearly",
+        body: [
+          "Every major department deserves its own clean mobile page listing services offered, verified consultant schedules, and direct reception contact details.",
+          "Accurate Google Business Profile listings help local residents confirm location, parking, and OPD timings without calling multiple numbers.",
+        ],
+      },
+      {
+        heading: "Lead With Factual Patient Education",
+        body: [
+          "Short doctor-approved explainers answering everyday questions earn genuine trust over time. Keep marketing enquiry forms strictly limited to general scheduling contact — never collect sensitive medical records.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Audit hospital timings, department pages, and phone numbers quarterly.",
+      "Route all health education content through doctor approval before posting.",
+      "Never promise medical outcomes or collect patient health data in marketing forms.",
+    ],
+    relatedServiceHref: "/industries/hospitals",
+    relatedServiceLabel: "Hospital Marketing",
+  },
+  {
+    slug: "how-doctors-build-digital-presence",
+    category: "Doctors",
+    accentHex: "#E9B8D0",
+    title: "How Doctors Can Build a Dignified Professional Digital Presence",
+    excerpt:
+      "A practical guide to personal profile websites, ethical educational reels, accurate local listings, and calm patient discovery without hype.",
+    readTime: "4 min read",
+    intro:
+      "Patients routinely search a doctor's name before booking a consultation. Having a calm, accurate online presence reassures families before they ever step into the clinic.",
+    sections: [
+      {
+        heading: "Unite Credentials, Specialities, and Clinic Hours",
+        body: [
+          "A concise personal website clarifies qualifications, areas of focus, clinic addresses, and how reception handles appointment requests — far cleaner than relying on outdated third-party directories alone.",
+        ],
+      },
+      {
+        heading: "Batch Short Educational Clips",
+        body: [
+          "Recording 45–60 minutes once a month from factual question prompts lets specialists stay consistently helpful online without disrupting consultation hours.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Keep tone reassuring, accurate, and free of exaggerated claims.",
+      "Ensure Google Business details match your primary clinic desk.",
+      "Always approve every caption for medical accuracy before publishing.",
+    ],
+    relatedServiceHref: "/industries/doctors",
+    relatedServiceLabel: "Doctor Branding",
+  },
+  {
+    slug: "jewellery-brand-content-strategy",
+    category: "Jewellery",
+    accentHex: "#E9B8D0",
+    title: "Jewellery Brand Content Strategy: Restraint Over Discount Noise",
+    excerpt:
+      "How showrooms and fine jewellery labels use lighting discipline, seasonal launch planning, and refined digital catalogues to protect brand prestige.",
+    readTime: "4 min read",
+    intro:
+      "Fine jewellery is purchased for milestones, heritage, and craft. Loud discount flyers flatten perceived value instantly, while calm editorial storytelling elevates every collection.",
+    sections: [
+      {
+        heading: "Plan Around Real Buying Calendars",
+        body: [
+          "Bridal seasons, Dhanteras, Diwali, and Akshaya Tritiya reward showrooms that tease collections weeks in advance rather than rushing graphics the night before.",
+        ],
+      },
+      {
+        heading: "Pair Macro Detail With Effortless Enquiry",
+        body: [
+          "Short vertical detail reels paired with clean highlights and direct WhatsApp collection links let families shortlist pieces comfortably before visiting the showroom.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Protect negative space, lighting consistency, and typography restraint.",
+      "Organise seasonal bridal and festive shoots ahead of peak dates.",
+      "Make WhatsApp collection enquiries one tap from every highlight.",
+    ],
+    relatedServiceHref: "/industries/jewellery",
+    relatedServiceLabel: "Jewellery Marketing",
+  },
+  {
+    slug: "google-business-profile-optimization-guide",
+    category: "Local SEO",
+    accentHex: "#C7F36B",
+    title: "How to Build a Stronger Google Business Profile for Local Discovery",
+    excerpt:
+      "Step-by-step fundamentals on categories, NAP accuracy, genuine photography, service descriptions, and thoughtful review replies.",
+    readTime: "5 min read",
+    intro:
+      "For clinics, cafés, showrooms, coaching centres, and local agencies, Google Business Profile is often seen before your website. Accuracy and steady upkeep matter far more than shortcuts.",
+    sections: [
+      {
+        heading: "Get Core Facts Right First",
+        body: [
+          "Choose the most accurate primary category, write a plain-English description explaining your real offerings, verify opening hours (including holidays), and keep phone numbers identical to your website.",
+        ],
+      },
+      {
+        heading: "Add Honest Visuals and Respond Calmly",
+        body: [
+          "Real exterior, interior, and team photos help visitors recognise your location instantly. Reply professionally to genuine customer feedback — never buy fake reviews or create fake branch listings.",
+        ],
+      },
+    ],
+    keyTakeaways: [
+      "Match your exact business name, address, and phone across web and Google.",
+      "Keep real photos, services, and holiday hours updated regularly.",
+      "Avoid spam keywords inside your profile title — focus on clarity and trust.",
+    ],
+    relatedServiceHref: "/services/local-seo",
+    relatedServiceLabel: "Local SEO Services",
+  },
 ];
 
 export function getInsightBySlug(slug: string): InsightArticle | undefined {

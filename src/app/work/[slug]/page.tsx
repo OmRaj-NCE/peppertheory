@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, CheckCircle2, ChevronRight } from "lucide-react";
 import { getProjectBySlug, PORTFOLIO_PROJECTS } from "@/data/projects";
-import { buildMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildMetadata } from "@/lib/seo";
 import { Button } from "@/components/ui/Button";
 
 interface PageProps {
@@ -36,6 +36,18 @@ export default async function ProjectDetailPage({ params }: PageProps) {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(
+            buildBreadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Work", path: "/work" },
+              { name: project.title, path: `/work/${project.slug}` },
+            ])
+          ),
+        }}
+      />
       <section
         data-nav-theme="dark"
         className="relative overflow-hidden bg-[#17151D] pt-28 pb-20 text-[#F5F0E8] sm:pt-36 sm:pb-28 pt-noise pt-noise-dark"

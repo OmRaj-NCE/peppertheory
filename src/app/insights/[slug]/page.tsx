@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, CheckCircle2, ChevronRight } from "lucide-react";
 import { getInsightBySlug, INSIGHTS } from "@/data/insights";
-import { buildMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildMetadata, getCanonicalBase } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { Button } from "@/components/ui/Button";
 
@@ -32,14 +32,34 @@ export default async function InsightArticlePage({ params }: PageProps) {
   const article = getInsightBySlug(slug);
   if (!article) notFound();
 
+  const base = getCanonicalBase();
   const articleJsonLd = {
     "@context": "https://schema.org",
-    "@type": "Article",
-    headline: article.title,
-    description: article.excerpt,
-    url: `${SITE_CONFIG.siteUrl}/insights/${article.slug}`,
-    author: { "@type": "Organization", name: SITE_CONFIG.name },
-    publisher: { "@type": "Organization", name: SITE_CONFIG.name },
+    "@graph": [
+      buildBreadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Insights", path: "/insights" },
+        { name: article.title, path: `/insights/${article.slug}` },
+      ]),
+      {
+        "@type": "BlogPosting",
+        headline: article.title,
+        description: article.excerpt,
+        url: `${base}/insights/${article.slug}`,
+        mainEntityOfPage: `${base}/insights/${article.slug}`,
+        inLanguage: "en",
+        author: { "@type": "Organization", name: SITE_CONFIG.name, url: base },
+        publisher: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: base,
+          logo: {
+            "@type": "ImageObject",
+            url: `${base}/assets/brand/logo-dark.png`,
+          },
+        },
+      },
+    ],
   };
 
   return (

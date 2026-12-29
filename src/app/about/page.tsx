@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { buildMetadata } from "@/lib/seo";
+import { buildBreadcrumbJsonLd, buildMetadata, getCanonicalBase } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/site-config";
 import { PROCESS_STAGES } from "@/data/homepage";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -39,8 +39,34 @@ const PRINCIPLES = [
 ];
 
 export default function AboutPage() {
+  const base = getCanonicalBase();
+  const aboutJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildBreadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "About", path: "/about" },
+      ]),
+      ...SITE_CONFIG.founders.map((f) => ({
+        "@type": "Person",
+        name: f.name,
+        jobTitle: f.role,
+        worksFor: {
+          "@type": "Organization",
+          name: SITE_CONFIG.name,
+          url: base,
+        },
+        description: f.bio,
+      })),
+    ],
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+      />
       {/* Brand Story Hero */}
       <section className="relative overflow-hidden bg-[#F5F0E8] pt-32 pb-20 sm:pt-40 sm:pb-28 pt-noise">
         <div

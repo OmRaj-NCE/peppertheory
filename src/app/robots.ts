@@ -1,8 +1,8 @@
 import type { MetadataRoute } from "next";
-import { SITE_CONFIG } from "@/lib/site-config";
+import { getCanonicalBase } from "@/lib/seo";
 
 export default function robots(): MetadataRoute.Robots {
-  const base = SITE_CONFIG.siteUrl.replace(/\/$/, "");
+  const base = getCanonicalBase();
   return {
     rules: [
       {
