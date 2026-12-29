@@ -64,7 +64,7 @@ export const INTERNAL_BASE_ECONOMICS: InternalPackageEconomics[] = [
       estimatedGrossMarginPercent: m.pct,
       marginStatus: m.status,
       notes:
-        "Profitable strictly when kept to supplied-footage editing (zero unbilled on-site shoots) and batch Canva/Figma templates.",
+        "UPDATED DEC 2026: Includes 9 reels + 20 carousels/month. HIGH WORKLOAD WATCH — profitable strictly with supplied footage, tight reusable carousel templates, and batched editing.",
     };
   })(),
   (() => {
@@ -89,7 +89,7 @@ export const INTERNAL_BASE_ECONOMICS: InternalPackageEconomics[] = [
       estimatedGrossMarginPercent: m.pct,
       marginStatus: m.status,
       notes:
-        "Core retainer tier. 3-month minimum (₹90,000) stabilizes onboarding recovery. Flagged: quote on-site shoots via add-on unless batched into quarterly agreement.",
+        "UPDATED DEC 2026: Includes 13 reels + 20 carousels/month (3-mo min ₹90,000). MARGIN WATCH — enforce batch templates, strict 2-round revisions, and quote on-site shoots separately.",
     };
   })(),
   (() => {
@@ -114,7 +114,7 @@ export const INTERNAL_BASE_ECONOMICS: InternalPackageEconomics[] = [
       estimatedGrossMarginPercent: m.pct,
       marginStatus: m.status,
       notes:
-        "Watch scope creep on 'landing-page optimisation' and custom edits — full new websites MUST stay separate one-time quotes.",
+        "UPDATED DEC 2026: Includes 17 reels + 20 carousels/month. Watch scope creep on custom edits and landing pages — full websites remain separate one-time quotes.",
     };
   })(),
 ];

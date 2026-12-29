@@ -53,7 +53,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Elevated monthly jewellery showcase using supplied studio/showroom visuals.",
         deliverables: [
           { service: "Product & heritage creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Refined luxury templates" },
-          { service: "Edited product reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited product reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Instagram profile optimisation", quantity: "1 setup", frequency: "Month 1 + review", productionMethod: "Highlights & bio" },
           { service: "Basic local visibility support", quantity: "1 check", frequency: "Monthly", productionMethod: "GBP review" },
           { service: "Monthly content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Occasion mix" },
@@ -69,7 +70,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day luxury brand growth covering festive launches, reels, and local SEO.",
         deliverables: [
           { service: "Premium product creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom editorial art direction" },
-          { service: "Edited jewellery reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited jewellery reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Collection campaign concepts", quantity: "1 concept", frequency: "Monthly", productionMethod: "Bridal/seasonal angle" },
           { service: "Festive content planning", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Advance calendar" },
           { service: "Local SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Showroom & GBP" },
@@ -86,7 +88,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Flagship luxury storytelling, collection launch direction, and advanced local search.",
         deliverables: [
           { service: "Luxury product & story creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke luxury design" },
-          { service: "Edited cinematic product reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited cinematic product reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Collection launch strategy", quantity: "2 themes", frequency: "Monthly", productionMethod: "Lookbook + teaser plan" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Search & profile hygiene" },
           { service: "Campaign creative direction", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Paid-ready variations" },
@@ -156,7 +159,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Cohesive monthly fashion feed with crisp reel edits from your lookbook clips.",
         deliverables: [
           { service: "Lookbook & styling creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Bold editorial templates" },
-          { service: "Edited fashion reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited fashion reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Drop mix sheet" },
           { service: "Profile & highlights refresh", quantity: "1 review", frequency: "Monthly", productionMethod: "Ordering & sizing clarity" },
         ],
@@ -171,7 +175,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day drop & campaign rhythm built for boutiques and growing labels.",
         deliverables: [
           { service: "Collection & carousel creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom editorial art direction" },
-          { service: "Edited lookbook & styling reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited lookbook & styling reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Collection launch campaign plan", quantity: "1 drop", frequency: "Monthly", productionMethod: "Teaser to launch flow" },
           { service: "Local / brand SEO hygiene", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Profile & catalog tips" },
           { service: "Monthly insights report", quantity: "1 report", frequency: "Monthly", productionMethod: "Reach & saves review" },
@@ -187,7 +192,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full seasonal creative engine with high reel output and paid-social asset prep.",
         deliverables: [
           { service: "Editorial drop & lookbook creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke direction" },
-          { service: "Edited fashion & styling reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited fashion & styling reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Ad-ready hook & campaign kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Multi-angle variations" },
           { service: "SEO & collection copy guidance", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Product discovery" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -256,7 +262,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Turn every completed event into polished reels and portfolio posts.",
         deliverables: [
           { service: "Decor & showcase creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Editorial templates" },
-          { service: "Edited event reveal reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied event footage" },
+          { service: "Edited event reveal reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied event footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Seasonal mix" },
           { service: "Profile & GBP hygiene", quantity: "1 check", frequency: "Monthly", productionMethod: "Enquiry link review" },
         ],
@@ -271,7 +278,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day seasonal booking engine uniting reels, portfolio storytelling, and local SEO.",
         deliverables: [
           { service: "Event & theme creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom visual identity" },
-          { service: "Edited wedding/event reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited wedding/event reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Seasonal campaign planning", quantity: "1 theme", frequency: "Monthly", productionMethod: "Wedding/festive angle" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Local event intent" },
           { service: "Monthly insights report", quantity: "1 report", frequency: "Monthly", productionMethod: "Performance overview" },
@@ -287,7 +295,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "High-output production pipeline for busy wedding & corporate event firms.",
         deliverables: [
           { service: "Portfolio & behind-the-scenes posts", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke design" },
-          { service: "Edited event & teaser reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited event & teaser reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Peak-season campaign creative kits", quantity: "2 kits", frequency: "Monthly", productionMethod: "Ad-ready concepts" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Search & profile" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -357,7 +366,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Polished monthly showcase of rooms, halls, and guest experience.",
         deliverables: [
           { service: "Property & venue creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Hospitality editorial layout" },
-          { service: "Edited venue/room reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited venue/room reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Room + banquet mix" },
           { service: "Google Business Profile hygiene", quantity: "1 check", frequency: "Monthly", productionMethod: "Photos & categories" },
         ],
@@ -372,7 +382,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day direct-enquiry engine pairing wedding reels, SEO, and campaign creatives.",
         deliverables: [
           { service: "Room, dining & banquet creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom luxury system" },
-          { service: "Edited venue & event reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited venue & event reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Wedding / season campaign kit", quantity: "1 theme", frequency: "Monthly", productionMethod: "Enquiry-ready creative" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Map & venue intent" },
           { service: "Booking enquiry flow audit", quantity: "1 check", frequency: "Monthly", productionMethod: "Direct CTA tuning" },
@@ -389,7 +400,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Comprehensive multi-outlet hospitality creative and seasonal campaign partnership.",
         deliverables: [
           { service: "Multi-venue hospitality creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke design" },
-          { service: "Edited property & celebration reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited property & celebration reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Wedding & corporate campaign kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready variations" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & GBP" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -406,13 +418,6 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
     ],
     relatedIndustries: ["event-planners", "cafes-restaurants", "travel-tourism"],
     portfolioSlugs: ["aayojan-house", "the-potbelly-patna"],
-    videoSample: {
-      src: "/assets/videos/restuarant.mp4",
-      title: "Hospitality Production Reel",
-      caption: "Local 9:16 hospitality master (click-to-load).",
-      localOnlyNote: "Local master preserved outside Git (78 MB). Connect CDN/compressed web copy for production.",
-      aspect: "9/16",
-    },
   },
   {
     slug: "cafes-restaurants",
@@ -466,7 +471,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Consistent food storytelling and crisp local visibility using supplied clips.",
         deliverables: [
           { service: "Food & menu creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Warm hospitality templates" },
-          { service: "Edited food & vibe reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited food & vibe reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Menu/profile presentation review", quantity: "1 check", frequency: "Month 1 + review", productionMethod: "Highlights & bio" },
           { service: "Basic local visibility support", quantity: "1 check", frequency: "Monthly", productionMethod: "GBP review" },
           { service: "Monthly content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Dish + weekend mix" },
@@ -479,10 +485,11 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
       },
       recommended: {
         tierId: "recommended",
-        summary: "90-day local buzz builder with monthly promos, 8 reels, and Google optimisation.",
+        summary: "90-day local buzz builder with monthly promos, 13 reels, and Google optimisation.",
         deliverables: [
           { service: "Food & mood creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom brand design" },
-          { service: "Edited food & ambience reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch edit" },
+          { service: "Edited food & ambience reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly promotional campaign", quantity: "1 theme", frequency: "Monthly", productionMethod: "Weekend/seasonal offer" },
           { service: "Menu & content strategy", quantity: "1 plan", frequency: "Monthly", productionMethod: "Calendar + hooks" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Map & review response guide" },
@@ -499,7 +506,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "High-energy creative engine for busy cafés, restaurants, and multi-outlet brands.",
         deliverables: [
           { service: "Signature dish & story creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke direction" },
-          { service: "Edited food & ambience reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited food & ambience reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Seasonal campaign concepts", quantity: "2 themes", frequency: "Monthly", productionMethod: "Multi-format assets" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Multi-keyword & GBP" },
           { service: "Campaign creative development", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Ad-ready variations" },
@@ -575,7 +583,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Elevated studio grid and steady reels using your real work clips.",
         deliverables: [
           { service: "Service & aesthetic creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Soft-editorial templates" },
-          { service: "Edited styling/studio reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited styling/studio reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Monthly schedule" },
           { service: "GBP hygiene check", quantity: "1 audit", frequency: "Monthly", productionMethod: "Hours & services" },
         ],
@@ -587,10 +596,11 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
       },
       recommended: {
         tierId: "recommended",
-        summary: "90-day local salon/wellness growth pairing 8 reels, bridal promos, and local SEO.",
+        summary: "90-day local salon/wellness growth pairing 13 reels, bridal promos, and local SEO.",
         deliverables: [
           { service: "Aesthetic & offer creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom studio identity" },
-          { service: "Edited beauty reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited beauty reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Festive / bridal promo plan", quantity: "1 theme", frequency: "Monthly", productionMethod: "Offer calendar" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Local discovery" },
           { service: "Monthly report", quantity: "1 report", frequency: "Monthly", productionMethod: "Insights summary" },
@@ -606,7 +616,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full visual studio engine with high reel cadence and campaign creative kits.",
         deliverables: [
           { service: "Signature aesthetic & FAQ creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited beauty & ambience reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited beauty & ambience reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Bridal / seasonal campaign kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Multi-format assets" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & GBP" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -675,7 +686,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Steady showroom showcase using your in-store clips and product photos.",
         deliverables: [
           { service: "Product & room-inspiration posts", quantity: "8 posts", frequency: "Monthly", productionMethod: "Clean retail templates" },
-          { service: "Edited showroom reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited showroom reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Category mix" },
           { service: "GBP hygiene check", quantity: "1 check", frequency: "Monthly", productionMethod: "Showroom hours & map" },
         ],
@@ -690,7 +702,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day showroom demand system pairing room reels, seasonal promos, and local SEO.",
         deliverables: [
           { service: "Collection & finish creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom editorial grid" },
-          { service: "Edited product & walkthrough reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited product & walkthrough reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly festive/promo campaign", quantity: "1 theme", frequency: "Monthly", productionMethod: "Offer kit" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Local intent" },
           { service: "Monthly insights report", quantity: "1 report", frequency: "Monthly", productionMethod: "Summary deck" },
@@ -706,7 +719,8 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full furniture retail creative engine with high reel output and campaign direction.",
         deliverables: [
           { service: "Multi-room & craft creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited furniture reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited furniture reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready formats" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & GBP" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },

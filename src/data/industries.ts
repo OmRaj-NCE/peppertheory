@@ -90,9 +90,9 @@ export const INDUSTRIES: IndustryData[] = [
       { stage: "04 Coordinate", action: "Team receives instant notification and tracks site-visit follow-up." },
     ],
     videoSample: {
-      src: VIDEO_ASSETS.villaReel.src,
-      title: "Villa Property Reel (Master)",
-      caption: "Supplied 9:16 property master (233 MB — click-to-load only).",
+      src: "/assets/videos/Real%20Estate%201.mp4",
+      title: "Real Estate Reel 1",
+      caption: "Supplied 9:16 property reel (deployed live · click-to-load).",
       aspect: "9/16",
     },
   },
@@ -208,12 +208,6 @@ export const INDUSTRIES: IndustryData[] = [
       { stage: "04 Return", action: "Consistent brand storytelling keeps your spot top-of-mind for weekends." },
     ],
     videoSample: {
-      src: VIDEO_ASSETS.restaurantEdit.src,
-      title: "Restaurant Edit Sample",
-      caption: "Supplied 9:16 hospitality master (click-to-load).",
-      aspect: "9/16",
-    },
-    secondaryVideoSample: {
       src: VIDEO_ASSETS.cafeGlowupReel.src,
       title: "Café Glow-Up Reel",
       caption: "Included as-is per Phase 02 (flags EDITOR RAJ watermark for review).",

@@ -52,7 +52,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Clear monthly educational presence and Google Business accuracy.",
         deliverables: [
           { service: "Programme & FAQ creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Structured templates" },
-          { service: "Edited campus / info reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited campus / info reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Academic cycle mix" },
           { service: "GBP hygiene check", quantity: "1 check", frequency: "Monthly", productionMethod: "Timings & admissions info" },
         ],
@@ -67,7 +68,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day admission visibility plan combining reels, local SEO, and enquiry checks.",
         deliverables: [
           { service: "Course, faculty & culture creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom brand design" },
-          { service: "Edited educational & campus reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited educational & campus reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Admission campaign creative kit", quantity: "1 theme", frequency: "Monthly", productionMethod: "Seasonal enquiry push" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Programme + city intent" },
           { service: "Enquiry flow review", quantity: "1 audit", frequency: "Monthly", productionMethod: "Form & WhatsApp check" },
@@ -84,7 +86,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Multi-programme content, seasonal admission kits, and active local search support.",
         deliverables: [
           { service: "Multi-course & story creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited info & culture reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited info & culture reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Admission campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready formats" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & GBP" },
           { service: "Existing landing-page copy tweaks", quantity: "Up to 2", frequency: "Monthly", productionMethod: "Existing pages" },
@@ -154,7 +157,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Clean product showcase & social consistency from supplied product media.",
         deliverables: [
           { service: "Product benefit & offer creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Conversion templates" },
-          { service: "Edited product / demo reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited product / demo reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Launch + education mix" },
           { service: "Storefront UX quick check", quantity: "1 audit", frequency: "Monthly", productionMethod: "Written notes" },
         ],
@@ -169,7 +173,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day creative testing & organic growth cadence for scaling D2C labels.",
         deliverables: [
           { service: "Product, carousel & promo creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom brand design" },
-          { service: "Edited product & hook-variant reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited product & hook-variant reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Launch / ad creative pack", quantity: "1 kit", frequency: "Monthly", productionMethod: "Static + vertical cuts" },
           { service: "Product-page SEO guidance", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Title & copy tips" },
           { service: "Analytics & performance review", quantity: "1 report", frequency: "Monthly", productionMethod: "Clear overview" },
@@ -185,7 +190,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full creative production velocity, launch direction, and funnel optimisation.",
         deliverables: [
           { service: "Product & campaign creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited product/demo reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited product/demo reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Paid-social creative kits", quantity: "2 kits", frequency: "Monthly", productionMethod: "Multi-hook test assets" },
           { service: "SEO & collection copy support", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Store hygiene" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -261,7 +267,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Sharp monthly delivery & detailing reels plus Google profile hygiene.",
         deliverables: [
           { service: "Vehicle & service creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "High-contrast templates" },
-          { service: "Edited automotive reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited automotive reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Deliveries + tips mix" },
           { service: "GBP hygiene check", quantity: "1 check", frequency: "Monthly", productionMethod: "Hours & services" },
         ],
@@ -273,10 +280,11 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
       },
       recommended: {
         tierId: "recommended",
-        summary: "90-day showroom & detailing engine with 8 reels, local SEO, and lead flows.",
+        summary: "90-day showroom & detailing engine with 13 reels, local SEO, and lead flows.",
         deliverables: [
           { service: "Model, PPF & promo creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom studio identity" },
-          { service: "Edited showcase & delivery reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited showcase & delivery reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Seasonal launch/offer kit", quantity: "1 theme", frequency: "Monthly", productionMethod: "Campaign ready" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Map & dealer intent" },
           { service: "Monthly report", quantity: "1 report", frequency: "Monthly", productionMethod: "Insights summary" },
@@ -292,7 +300,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "High-energy automotive media, campaign variations, and active local visibility.",
         deliverables: [
           { service: "Launch & craft creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited automotive reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited automotive reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready variations" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & GBP" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -361,7 +370,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Steady gym/studio presence turning floor clips into motivating reels.",
         deliverables: [
           { service: "Training, tip & schedule creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Energetic templates" },
-          { service: "Edited fitness reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited fitness reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Monthly schedule" },
           { service: "GBP hygiene check", quantity: "1 check", frequency: "Monthly", productionMethod: "Timings & map" },
         ],
@@ -373,10 +383,11 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
       },
       recommended: {
         tierId: "recommended",
-        summary: "90-day local membership system pairing 8 reels, promos, and local SEO.",
+        summary: "90-day local membership system pairing 13 reels, promos, and local SEO.",
         deliverables: [
           { service: "Programme & coaching creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom brand design" },
-          { service: "Edited training & energy reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited training & energy reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Trial / seasonal promo kit", quantity: "1 theme", frequency: "Monthly", productionMethod: "Offer calendar" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Nearby search intent" },
           { service: "Monthly report", quantity: "1 report", frequency: "Monthly", productionMethod: "Summary deck" },
@@ -392,7 +403,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full fitness brand production with high reel velocity and campaign prep.",
         deliverables: [
           { service: "Multi-programme & story creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited fitness reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited fitness reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready variations" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & GBP" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -461,7 +473,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Inspirational monthly destination feed using real trip clips & photos.",
         deliverables: [
           { service: "Destination & tip creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Editorial travel templates" },
-          { service: "Edited travel reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied trip footage" },
+          { service: "Edited travel reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied trip footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Seasonal destination mix" },
           { service: "GBP hygiene check", quantity: "1 check", frequency: "Monthly", productionMethod: "Agency details" },
         ],
@@ -476,7 +489,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day seasonal booking engine pairing reels, trip launches, and local SEO.",
         deliverables: [
           { service: "Itinerary & destination creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom visual identity" },
-          { service: "Edited destination reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited destination reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Seasonal trip campaign kit", quantity: "1 theme", frequency: "Monthly", productionMethod: "Launch sequence" },
           { service: "Local / search SEO hygiene", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Route & GBP signals" },
           { service: "Monthly insights report", quantity: "1 report", frequency: "Monthly", productionMethod: "Overview deck" },
@@ -492,7 +506,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full travel storytelling across high-volume departures and campaign testing.",
         deliverables: [
           { service: "Multi-route & guide creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke direction" },
-          { service: "Edited travel reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited travel reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Departure campaign kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready formats" },
           { service: "Advanced SEO guidance", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Destination content" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -561,7 +576,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Crisp educational presence across LinkedIn/Instagram and Google hygiene.",
         deliverables: [
           { service: "Authority & explainer creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Executive templates" },
-          { service: "Edited founder intro / insight clips", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied talking-head" },
+          { service: "Edited founder intro / insight clips", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied talking-head" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Practice-area mix" },
           { service: "GBP hygiene check", quantity: "1 check", frequency: "Monthly", productionMethod: "Listing accuracy" },
         ],
@@ -576,7 +592,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day thought-leadership, SEO, and consultation-funnel programme.",
         deliverables: [
           { service: "Thought-leadership carousels & posts", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom firm visual system" },
-          { service: "Edited insight / explainer videos", quantity: "8 videos", frequency: "Monthly", productionMethod: "Supplied / batch clips" },
+          { service: "Edited insight / explainer videos", quantity: "13 videos", frequency: "Monthly", productionMethod: "Supplied / batch clips" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly content strategy", quantity: "1 plan", frequency: "Monthly", productionMethod: "Topic & angle map" },
           { service: "Local & on-page SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Search visibility" },
           { service: "Monthly performance review", quantity: "1 report", frequency: "Monthly", productionMethod: "Summary deck" },
@@ -592,7 +609,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Comprehensive firm authority, video insights, SEO, and lead-funnel refinement.",
         deliverables: [
           { service: "Multi-practice editorial creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke executive system" },
-          { service: "Edited authority video clips", quantity: "12 videos", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited authority video clips", quantity: "17 videos", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "B2B campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Offer/webinar assets" },
           { service: "Advanced SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Content & technical" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },
@@ -661,7 +679,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Polished monthly workspace & community feed plus Google hygiene.",
         deliverables: [
           { service: "Space, perk & community creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Modern studio templates" },
-          { service: "Edited workspace reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited workspace reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Monthly schedule" },
           { service: "GBP hygiene check", quantity: "1 check", frequency: "Monthly", productionMethod: "Map & hours" },
         ],
@@ -676,7 +695,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day occupancy growth plan combining reels, local SEO, and tour funnels.",
         deliverables: [
           { service: "Cabin, perk & event creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom brand design" },
-          { service: "Edited ambience & community reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited ambience & community reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly offer / event kit", quantity: "1 theme", frequency: "Monthly", productionMethod: "Day-pass / cabin push" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "City + workspace intent" },
           { service: "Monthly insights report", quantity: "1 report", frequency: "Monthly", productionMethod: "Summary deck" },
@@ -692,7 +712,8 @@ export const GROWTH_AND_B2B_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Multi-location flex-space storytelling, campaign kits, and local SEO.",
         deliverables: [
           { service: "Multi-floor / event creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited workspace reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited workspace reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready formats" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & GBP" },
           { service: "Monthly strategy call", quantity: "1 call", frequency: "Monthly", productionMethod: "Founder review" },

@@ -123,7 +123,7 @@ export function WorkGallery() {
           <p className="eyebrow mb-6 text-[#FF7357]">
             Supplied Video &amp; Reel Samples ({filteredReels.length})
           </p>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {filteredReels.map((reel) => (
               <div
                 key={reel.id}

@@ -79,7 +79,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Steady, ethical educational presence and clean local profile hygiene.",
         deliverables: [
           { service: "Educational / awareness creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Designed templates" },
-          { service: "Edited hospital awareness reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited hospital awareness reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar & topic review", quantity: "1 plan", frequency: "Monthly", productionMethod: "Digital strategy sheet" },
           { service: "Google Business Profile hygiene check", quantity: "1 audit", frequency: "Monthly", productionMethod: "Listing accuracy update" },
           { service: "Activity summary report", quantity: "1 report", frequency: "Monthly", productionMethod: "PDF / deck summary" },
@@ -104,7 +105,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Consistent 90-day authority programme uniting education, video, and local search.",
         deliverables: [
           { service: "Department & health education creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom brand design" },
-          { service: "Edited doctor & facility reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied footage / scheduled batch" },
+          { service: "Edited doctor & facility reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied footage / scheduled batch" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Specialty-wise content strategy", quantity: "1 strategy", frequency: "Monthly", productionMethod: "Editorial planning" },
           { service: "Local SEO & GBP optimisation activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & profile updates" },
           { service: "Appointment enquiry journey review", quantity: "1 review", frequency: "Monthly", productionMethod: "UX & CTA audit" },
@@ -131,7 +133,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Comprehensive hospital communications, multi-department video, and local growth.",
         deliverables: [
           { service: "Multi-department education creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke editorial system" },
-          { service: "Edited department & awareness reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit queue" },
+          { service: "Edited department & awareness reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit queue" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Awareness campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Static + reel concepts" },
           { service: "Advanced local SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Technical & content hygiene" },
           { service: "Minor website copy/profile updates", quantity: "Up to 4", frequency: "Monthly", productionMethod: "Existing CMS/pages only" },
@@ -216,7 +219,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Dignified monthly education and clean profile consistency for busy specialists.",
         deliverables: [
           { service: "Educational / myth-vs-fact creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Clean editorial templates" },
-          { service: "Edited doctor talking-head reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Doctor-recorded clips" },
+          { service: "Edited doctor talking-head reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Doctor-recorded clips" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Topic prompt & script outlines", quantity: "4 outlines", frequency: "Monthly", productionMethod: "Written brief" },
           { service: "Profile & GBP basic review", quantity: "1 check", frequency: "Monthly", productionMethod: "Accuracy audit" },
         ],
@@ -231,7 +235,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day personal authority builder combining scripted reels, design, and local SEO.",
         deliverables: [
           { service: "Speciality education creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom personal brand kit" },
-          { service: "Edited doctor reels & explainers", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited doctor reels & explainers", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Speciality content calendar & scripts", quantity: "1 plan", frequency: "Monthly", productionMethod: "Structured topics" },
           { service: "Local SEO & Google Business optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Profile + keyword hygiene" },
           { service: "Appointment enquiry flow check", quantity: "1 audit", frequency: "Monthly", productionMethod: "UX review" },
@@ -248,7 +253,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "High-touch speciality branding across video, social, local search, and profile updates.",
         deliverables: [
           { service: "Speciality & carousel creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke design system" },
-          { service: "Edited doctor reels & short explainers", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited doctor reels & short explainers", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Speciality awareness campaigns", quantity: "2 themes", frequency: "Monthly", productionMethod: "Creative asset kit" },
           { service: "Advanced local SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Content & listing signals" },
           { service: "Minor profile/website updates", quantity: "Up to 4", frequency: "Monthly", productionMethod: "Existing site only" },
@@ -330,7 +336,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Steady clinic presence and foundational Google local visibility.",
         deliverables: [
           { service: "Treatment & care education creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Designed templates" },
-          { service: "Edited clinic reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited clinic reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Scheduled themes" },
           { service: "Google Business Profile maintenance", quantity: "1 check", frequency: "Monthly", productionMethod: "Hours & category check" },
         ],
@@ -345,7 +352,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day local growth programme balancing educational reels, SEO, and enquiry clarity.",
         deliverables: [
           { service: "Treatment-specific creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom clinic visual system" },
-          { service: "Edited clinic & practitioner reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited clinic & practitioner reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Service & location signals" },
           { service: "Appointment enquiry journey check", quantity: "1 review", frequency: "Monthly", productionMethod: "Conversion audit" },
           { service: "Monthly performance summary", quantity: "1 report", frequency: "Monthly", productionMethod: "Clear overview" },
@@ -361,7 +369,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full multi-treatment content, awareness campaigns, and active local optimisation.",
         deliverables: [
           { service: "Treatment & FAQ creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke design" },
-          { service: "Edited clinic reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited clinic reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Seasonal / awareness campaign kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Creative pack" },
           { service: "Advanced local SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page & profile" },
           { service: "Website/profile micro-updates", quantity: "Up to 4", frequency: "Monthly", productionMethod: "Existing pages" },
@@ -437,7 +446,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Consistent social visibility and clean project presentation using supplied footage.",
         deliverables: [
           { service: "Project & locality social creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Designed templates" },
-          { service: "Edited property reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited property reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Project mix sheet" },
           { service: "Instagram profile optimisation", quantity: "1 setup", frequency: "Month 1 + review", productionMethod: "Bio & highlights" },
           { service: "Basic Google Business Profile support", quantity: "1 check", frequency: "Monthly", productionMethod: "Listing hygiene" },
@@ -454,7 +464,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day project marketing engine with campaign creatives, SEO, and enquiry routing.",
         deliverables: [
           { service: "Project & benefit creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom architectural layout" },
-          { service: "Edited property reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited property reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly content & launch strategy", quantity: "1 plan", frequency: "Monthly", productionMethod: "Structured calendar" },
           { service: "Project campaign creative kit", quantity: "1 kit", frequency: "Monthly", productionMethod: "Ad-ready formats" },
           { service: "Local SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Locality & GBP signals" },
@@ -472,7 +483,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "High-output real estate creative, landing-page refinement, and lead-tracking partnership.",
         deliverables: [
           { service: "Multi-project creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke creative direction" },
-          { service: "Edited property reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched queue" },
+          { service: "Edited property reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched queue" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Advanced content & campaign creatives", quantity: "2 kits", frequency: "Monthly", productionMethod: "Multi-angle variations" },
           { service: "Advanced local SEO activities", quantity: "Ongoing", frequency: "Monthly", productionMethod: "On-page + profile" },
           { service: "Landing-page optimisation (existing)", quantity: "Up to 2 pages", frequency: "Monthly", productionMethod: "Copy & CTA tuning" },
@@ -575,7 +587,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Calm, curated editorial feed presenting your best completed work.",
         deliverables: [
           { service: "Project showcase & material creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Minimal editorial layout" },
-          { service: "Edited space walkthrough reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Edited space walkthrough reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied footage edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Design-led mix" },
           { service: "Profile & GBP review", quantity: "1 check", frequency: "Monthly", productionMethod: "Visual consistency" },
         ],
@@ -590,7 +603,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day studio authority system across reels, moodboards, and local search.",
         deliverables: [
           { service: "Portfolio & process creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom studio grid" },
-          { service: "Edited walkthrough & detail reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Edited walkthrough & detail reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch footage" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Monthly studio content strategy", quantity: "1 plan", frequency: "Monthly", productionMethod: "Editorial themes" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Search visibility" },
           { service: "Monthly insights report", quantity: "1 report", frequency: "Monthly", productionMethod: "Clear summary" },
@@ -606,7 +620,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Full visual storytelling, launch campaigns, and consultation funnel refinement.",
         deliverables: [
           { service: "Editorial showcase & carousels", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke direction" },
-          { service: "Edited project reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited project reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Launch / exhibition creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Campaign concepts" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Keywords & content" },
           { service: "Existing portfolio updates", quantity: "Up to 4", frequency: "Monthly", productionMethod: "Case study uploads" },
@@ -676,7 +691,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Foundational trust-building social presence using real site progress clips.",
         deliverables: [
           { service: "Build-quality & process creatives", quantity: "8 posts", frequency: "Monthly", productionMethod: "Structured templates" },
-          { service: "Edited site-progress reels", quantity: "4 reels", frequency: "Monthly", productionMethod: "Supplied phone clips" },
+          { service: "Edited site-progress reels", quantity: "9 reels", frequency: "Monthly", productionMethod: "Supplied phone clips" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Content calendar", quantity: "1 plan", frequency: "Monthly", productionMethod: "Monthly schedule" },
           { service: "Google Business Profile hygiene", quantity: "1 check", frequency: "Monthly", productionMethod: "Accuracy review" },
         ],
@@ -691,7 +707,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "90-day credibility & local search plan built for high-trust construction enquiries.",
         deliverables: [
           { service: "Engineering & build creatives", quantity: "12 posts", frequency: "Monthly", productionMethod: "Custom brand design" },
-          { service: "Edited site & client-journey reels", quantity: "8 reels", frequency: "Monthly", productionMethod: "Supplied / batch edit" },
+          { service: "Edited site & client-journey reels", quantity: "13 reels", frequency: "Monthly", productionMethod: "Supplied / batch edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Local SEO & GBP optimisation", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Local discovery" },
           { service: "Enquiry form & WhatsApp flow review", quantity: "1 audit", frequency: "Monthly", productionMethod: "Lead capture check" },
           { service: "Monthly progress report", quantity: "1 report", frequency: "Monthly", productionMethod: "PDF overview" },
@@ -707,7 +724,8 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         summary: "Active multi-site showcase, campaign creative, and enquiry pipeline support.",
         deliverables: [
           { service: "Multi-site & process creatives", quantity: "16 posts", frequency: "Monthly", productionMethod: "Bespoke system" },
-          { service: "Edited progress & showcase reels", quantity: "12 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Edited progress & showcase reels", quantity: "17 reels", frequency: "Monthly", productionMethod: "Supplied + batched edit" },
+          { service: "Carousel posts", quantity: "20 carousels", frequency: "Monthly", productionMethod: "Designed multi-slide series" },
           { service: "Campaign creative kits", quantity: "2 themes", frequency: "Monthly", productionMethod: "Ad-ready assets" },
           { service: "Advanced local SEO", quantity: "Ongoing", frequency: "Monthly", productionMethod: "Content & profile" },
           { service: "Existing site project updates", quantity: "Up to 4", frequency: "Monthly", productionMethod: "Portfolio uploads" },

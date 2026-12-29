@@ -400,14 +400,14 @@ export const SERVICES: ServiceData[] = [
     ],
     media: {
       type: "video",
-      src: VIDEO_ASSETS.restaurantEdit.src,
+      src: "/assets/videos/Real%20Estate%201.mp4",
       aspect: "9/16",
-      caption: "Hospitality edit sample (9:16 master · click to load).",
+      caption: "Vertical production reel sample (1080×1920 · click to load).",
     },
     secondaryVideo: {
-      src: VIDEO_ASSETS.cafeEdit.src,
-      title: "Café Promotional Edit",
-      caption: "Vertical café edit sample (click-to-load master).",
+      src: "/assets/videos/Doctor%201.mp4",
+      title: "Doctor Production Reel",
+      caption: "Vertical healthcare reel sample (1080×1920 · 4.09 MB · click to load).",
       aspect: "9/16",
     },
     relatedIndustries: [
@@ -562,9 +562,9 @@ export const SERVICES: ServiceData[] = [
       caption: "Live procedural Three.js brand sculpture running directly in WebGL with SVG fallback.",
     },
     secondaryVideo: {
-      src: VIDEO_ASSETS.villaReel.src,
-      title: "Villa Property Reel (Master)",
-      caption: "233 MB master file — strictly click-to-load (`preload='none'`).",
+      src: "/assets/videos/Real%20Estate%201.mp4",
+      title: "Real Estate Reel Sample",
+      caption: "Vertical property reel (1080×1920 · deployed live · click to load).",
       aspect: "9/16",
     },
     relatedIndustries: [

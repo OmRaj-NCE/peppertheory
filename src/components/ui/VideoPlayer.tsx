@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Play } from "lucide-react";
+import { AlertCircle, Play } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface VideoPlayerProps {
@@ -19,7 +19,7 @@ interface VideoPlayerProps {
 /**
  * Reusable responsive video container built for both 16:9 landscape and 9:16 vertical reels.
  * Defaults to `preload="none"` + click-to-load playback so large supplied masters
- * never block initial page performance.
+ * never block initial page performance, with an honest error state if a video fails to load.
  */
 export function VideoPlayer({
   src,
@@ -33,6 +33,7 @@ export function VideoPlayer({
   className,
 }: VideoPlayerProps) {
   const [activated, setActivated] = useState(autoPlayMuted);
+  const [failed, setFailed] = useState(false);
 
   return (
     <div
@@ -42,7 +43,17 @@ export function VideoPlayer({
         className
       )}
     >
-      {activated ? (
+      {failed ? (
+        <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-[#17151D] p-5 text-center text-[#F5F0E8]">
+          <AlertCircle className="h-7 w-7 text-[#FF7357]" aria-hidden="true" />
+          <p className="font-display text-xs font-semibold uppercase tracking-[0.12em]">
+            Video unavailable
+          </p>
+          <p className="text-[0.7rem] leading-relaxed text-[#F5F0E8]/60">
+            This clip is not hosted on the current deployment yet.
+          </p>
+        </div>
+      ) : activated ? (
         <video
           src={src}
           title={title}
@@ -53,6 +64,7 @@ export function VideoPlayer({
           loop={loop}
           playsInline
           controls={!autoPlayMuted}
+          onError={() => setFailed(true)}
           className={cn(
             "h-full w-full",
             objectFit === "cover" ? "object-cover" : "object-contain"
