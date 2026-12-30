@@ -85,6 +85,32 @@ export const JEWELLERY_VIDEO_SHOWCASE: JewelleryVideoItem[] = [
       "Uses a fictional demo profile ('bombayfashion') to illustrate profile-optimisation strategy — not a jewellery client case study.",
     accent: "#C7F36B",
   },
+  {
+    id: "jwellery-5",
+    filename: "jwellery 5.mp4",
+    src: "/assets/videos/jwellery%205.mp4",
+    title: "Editorial Stop-Scroll Product Reveal",
+    marketingPurpose: "Luxury Hook & Product Showcase Reel",
+    meta: "720×1280 · 9:16 · 8.9s · 0.64 MB",
+    description:
+      "High-fashion kinetic typography sequence ('STOP → THIS → THIS → ANDD') pairing burgundy leather gloves with rings, cuffs, and drop earrings against a warm neutral backdrop — ultra-lightweight and built for fast retention.",
+    ownershipNote:
+      "Visual showcase sample only. No brand claim, material purity, price, or campaign metric is implied.",
+    accent: "#E9B8D0",
+  },
+  {
+    id: "jwellery-4",
+    filename: "Jwellery 4.mp4",
+    src: "/assets/videos/Jwellery%204.mp4",
+    title: "Humour Hook-to-Showroom Tray Reveal",
+    marketingPurpose: "Pattern-Interrupt & Catalogue Reel",
+    meta: "720×1280 · 9:16 · 12.0s · 3.09 MB",
+    description:
+      "Scroll-stopping opener ('Money Can't Buy Happiness' over currency notes) transitioning with 'Really ??' into display trays of rings, earrings, and pendant sets.",
+    ownershipNote:
+      "Supplied showroom sample displaying a circular 'YJ' wall logo — listed neutrally with no claimed client relationship, purity claim, or performance metric.",
+    accent: "#5265F5",
+  },
 ];
 
 export const NEW_YEAR_OFFER = {

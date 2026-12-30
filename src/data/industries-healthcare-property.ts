@@ -534,6 +534,12 @@ export const HEALTHCARE_AND_PROPERTY_INDUSTRIES: IndustryCatalogItem[] = [
         caption: "1080×1920 · 85.5s · click-to-load",
         aspect: "9/16",
       },
+      {
+        src: "/assets/videos/Promotional%20content%202.mp4",
+        title: "Before / After Commercial Shoot & Edit",
+        caption: "1080×1920 · 25.6s · raw vs. graded VFX tracking",
+        aspect: "9/16",
+      },
     ],
   },
   {

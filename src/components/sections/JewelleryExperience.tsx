@@ -66,7 +66,7 @@ export function JewelleryExperience() {
           <div className="max-w-3xl">
             <p className="eyebrow text-[#E9B8D0]">Verified Supplied Reel Samples</p>
             <h2 className="mt-3 text-display-lg uppercase text-[#F5F0E8]">
-              Three formats, three distinct{" "}
+              Five formats, five distinct{" "}
               <span className="text-editorial-accent normal-case tracking-normal text-[#FF7357]">
                 roles.
               </span>
@@ -77,7 +77,7 @@ export function JewelleryExperience() {
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 lg:grid-cols-3">
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {JEWELLERY_VIDEO_SHOWCASE.map((vid) => (
               <article
                 key={vid.id}

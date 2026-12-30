@@ -210,6 +210,12 @@ export const RETAIL_AND_HOSPITALITY_INDUSTRIES: IndustryCatalogItem[] = [
     ],
     relatedIndustries: ["jewellery", "beauty-wellness", "ecommerce"],
     portfolioSlugs: [],
+    videoSample: {
+      src: "/assets/videos/Promotional%20content%203.mp4",
+      title: "Retail Menswear Storefront & VFX Promo Sample",
+      caption: "720×1280 · 18.5s · click-to-load sample (neutral label)",
+      aspect: "9/16",
+    },
   },
   {
     slug: "event-planners",
