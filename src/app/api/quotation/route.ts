@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getCatalogIndustryBySlug } from "@/data/industries-catalog";
+import { NEW_YEAR_OFFER } from "@/data/jewellery-campaign";
 import {
   calculateEstimateTotals,
   formatINR,
@@ -28,6 +29,7 @@ const quotationSchema = z.object({
   industrySlug: z.string().trim().min(1).max(80),
   packageId: z.enum(["beginner", "recommended", "professional"]),
   addonIds: z.array(z.string().trim()).max(12).optional().default([]),
+  bonusSlug: z.string().trim().max(60).optional().default(""),
   businessName: z.string().trim().max(150).optional().default(""),
   location: z.string().trim().max(120).optional().default(""),
   website: z.string().trim().max(250).optional().default(""),
@@ -95,6 +97,10 @@ export async function POST(request: Request) {
 
   // Always recalculate prices server-side — never trust client totals.
   const totals = calculateEstimateTotals(d.packageId as PackageTierId, d.addonIds);
+  const hasNewYearBonus =
+    NEW_YEAR_OFFER.active &&
+    d.industrySlug === "jewellery" &&
+    d.bonusSlug === NEW_YEAR_OFFER.slug;
 
   const waLines = [
     `Hi Pepper Theory, I'd like to discuss Preliminary Estimate ${d.referenceId}.`,
@@ -106,6 +112,9 @@ export async function POST(request: Request) {
       : `Commitment: Month-to-month`,
     totals.selectedAddons.length > 0
       ? `Add-Ons: ${totals.selectedAddons.map((a) => `${a.name} (${formatINR(a.priceINR)} ${a.billingType})`).join(", ")}`
+      : null,
+    hasNewYearBonus
+      ? `New Year Bonus (Added Value, Non-Monetary): Complimentary Jewellery Brand & Instagram Audit + Campaign Creative Concept`
       : null,
     `Estimated Min Agency Total: ${formatINR(totals.minimumAgencyCommitment)}`,
     `Contact: ${d.contactName} (${d.phone})`,
@@ -128,6 +137,7 @@ export async function POST(request: Request) {
       {
         ok: false,
         configured: false,
+        bonusApplied: hasNewYearBonus ? NEW_YEAR_OFFER.slug : null,
         whatsappUrl,
         serverTotals: {
           monthlyTotal: totals.monthlyTotal,
@@ -162,7 +172,7 @@ export async function POST(request: Request) {
           services: d.selectedServices,
           budget: `${totals.pkg.name} ${formatINR(totals.monthlyTotal)}/mo (min ${formatINR(totals.minimumAgencyCommitment)})`,
           timeline: `${totals.minimumMonths} mo min`,
-          description: `[${d.referenceId}] Stage: ${d.stage || "—"} | Objective: ${d.objective || "—"} | Add-ons: ${totals.selectedAddons.map((a) => a.name).join(", ") || "None"} | Notes: ${d.notes || "—"}`,
+          description: `[${d.referenceId}] Stage: ${d.stage || "—"} | Objective: ${d.objective || "—"} | Add-ons: ${totals.selectedAddons.map((a) => a.name).join(", ") || "None"}${hasNewYearBonus ? " | Bonus: New Year Audit & Campaign Concept (added value)" : ""} | Notes: ${d.notes || "—"}`,
           existing_presence: d.website || d.social || null,
           consent: d.consent,
         }),
@@ -189,6 +199,7 @@ export async function POST(request: Request) {
             <p><strong>Business:</strong> ${esc(d.businessName || "—")}</p>
             <p><strong>Industry:</strong> ${esc(industry.name)}</p>
             <p><strong>Package:</strong> ${esc(totals.pkg.name)} (${formatINR(totals.pkg.monthlyPriceINR)}/mo)</p>
+            ${hasNewYearBonus ? `<p><strong>New Year Bonus (Added Value):</strong> Complimentary Jewellery Brand &amp; Instagram Audit + Campaign Creative Concept</p>` : ""}
             <p><strong>Min Agency Total:</strong> ${formatINR(totals.minimumAgencyCommitment)}</p>
             <p><strong>Contact:</strong> ${esc(d.contactName)} · ${esc(d.phone)} · ${esc(d.email || "—")}</p>
             <p><strong>Notes:</strong> ${esc(d.notes || "—")}</p>
@@ -208,6 +219,7 @@ export async function POST(request: Request) {
   return NextResponse.json({
     ok: true,
     referenceId: d.referenceId,
+    bonusApplied: hasNewYearBonus ? NEW_YEAR_OFFER.slug : null,
     whatsappUrl,
     serverTotals: {
       monthlyTotal: totals.monthlyTotal,

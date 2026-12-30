@@ -12,9 +12,11 @@ import {
   Loader2,
   MessageCircle,
   Send,
+  Sparkles,
   XCircle,
 } from "lucide-react";
 import type { IndustryCatalogItem } from "@/data/industries-catalog";
+import { NEW_YEAR_OFFER } from "@/data/jewellery-campaign";
 import {
   calculateEstimateTotals,
   formatINR,
@@ -49,6 +51,7 @@ interface ProposalCardProps {
   industry: IndustryCatalogItem;
   packageId: PackageTierId;
   addonIds: string[];
+  bonusActive?: boolean;
   values: ProposalFormValues;
   onPackageChange: (tier: PackageTierId) => void;
   onToggleAddon: (addonId: string) => void;
@@ -59,6 +62,7 @@ export function ProposalCard({
   industry,
   packageId,
   addonIds,
+  bonusActive = false,
   values,
   onPackageChange,
   onToggleAddon,
@@ -95,6 +99,9 @@ export function ProposalCard({
     totals.selectedAddons.length > 0
       ? `Add-Ons: ${totals.selectedAddons.map((a) => `${a.name} (${formatINR(a.priceINR)} ${a.billingType})`).join("; ")}`
       : null,
+    bonusActive
+      ? `New Year Bonus Requested (Added Value, Non-Monetary): Complimentary Jewellery Brand & Instagram Audit + Campaign Creative Concept (eligible new jewellery clients; no discount on monthly fee)`
+      : null,
     `Estimated Minimum Agency Total: ${formatINR(totals.minimumAgencyCommitment)}`,
     values.contactName ? `Contact: ${values.contactName} (${values.phone || "—"})` : null,
     values.notes ? `Notes: ${values.notes}` : null,
@@ -106,6 +113,7 @@ export function ProposalCard({
     const params = new URLSearchParams();
     params.set("package", packageId);
     if (addonIds.length > 0) params.set("addons", addonIds.join(","));
+    if (bonusActive) params.set("bonus", NEW_YEAR_OFFER.slug);
     const url = `${window.location.origin}/quotation/${industry.slug}?${params.toString()}`;
     try {
       await navigator.clipboard.writeText(url);
@@ -142,6 +150,7 @@ export function ProposalCard({
           industrySlug: industry.slug,
           packageId,
           addonIds,
+          bonusSlug: bonusActive ? NEW_YEAR_OFFER.slug : undefined,
           businessName: values.businessName,
           location: values.location,
           website: values.website,
@@ -352,6 +361,44 @@ export function ProposalCard({
               ))}
             </div>
           </div>
+
+          {/* New Year Bonus — Added Value (Non-Monetary) */}
+          {bonusActive && (
+            <div className="rounded-2xl border border-[#E9B8D0]/40 bg-[#E9B8D0]/[0.08] p-5 print:border-black/25 print:bg-neutral-50">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className="inline-flex items-center gap-1.5 font-display text-xs font-bold uppercase tracking-[0.12em] text-[#E9B8D0] print:text-black">
+                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                  New Year Bonus — Added Value (Not a Discount)
+                </p>
+                <span className="rounded-full bg-[#C7F36B] px-2.5 py-0.5 font-display text-[0.62rem] font-bold uppercase tracking-[0.1em] text-[#17151D] print:border print:border-black/20 print:bg-white">
+                  Eligible New Clients
+                </span>
+              </div>
+              <div className="mt-4 grid gap-4 md:grid-cols-2">
+                {NEW_YEAR_OFFER.bonusDeliverables.map((bonus) => (
+                  <div key={bonus.title} className="text-xs text-[#F5F0E8]/82 print:text-black/85">
+                    <p className="font-display font-bold text-[#F5F0E8] print:text-black">
+                      {bonus.title}
+                    </p>
+                    <ul className="mt-2 space-y-1">
+                      {bonus.items.map((item) => (
+                        <li key={item} className="flex items-start gap-2">
+                          <CheckCircle2
+                            className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#C7F36B] print:text-black"
+                            aria-hidden="true"
+                          />
+                          <span>{item}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-3 text-[0.68rem] text-[#F5F0E8]/60 print:text-black/65">
+                Standard monthly package fees remain unchanged. This bonus carries no cash value and excludes execution shoots, paid ads, and creator fees.
+              </p>
+            </div>
+          )}
 
           {/* Selected Optional Add-Ons (interactive toggle in live mode) */}
           {totals.selectedAddons.length > 0 && (

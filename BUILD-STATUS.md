@@ -1,9 +1,9 @@
 # PEPPER THEORY — Build Status
 
-> **Last updated:** 2026-12-29  
+> **Last updated:** 2026-12-30  
 > **Project root:** `C:\Users\DELL\Downloads\PaperTheory`  
 > **Production URL:** `https://peppertheory.vercel.app`  
-> **Current stage:** **Industry Domination & Interactive Quotation System — COMPLETE (`92/92` static + 2 APIs · `ISSUES_COUNT=0`)**
+> **Current stage:** **Jewellery 30-Day Content Strategy, 3 Verified Videos & New Year Bonus Offer — Updating & Verifying**
 
 ---
 
@@ -17,6 +17,8 @@
 | Lighthouse Performance Pass | **Done** | Deferred/lazy-mounted WebGL scenes, halved segment counts, replaced `THREE.Clock`, opt-in Hero intro film (`9068f4e`). |
 | **Industry Domination (20 Playbooks + 4 New Services)** | **Done** | Built **17 mandatory + 3 researched industries** (`20` unique pages with distinct moods & 60 package matrices, plus preserved `/industries/healthcare` & `/industries/hospitality` hubs). Added `local-seo`, `branding`, `content-strategy`, and `lead-generation-systems` (12 services total). |
 | **Signature Quotation Studio & Policies** | **Done** | Built `/quotation` + 20 `/quotation/[industry]` routes, droplet preloader, floating Proposal Card (`Preliminary Estimate`), print/PDF CSS, share links, server-recalculating `/api/quotation`, and 4 policy pages (`/service-scope`, `/payment-policy`, `/cancellation-policy`, `/quotation-terms`). |
+| **Technical SEO & GSC Verification** | **Done** | Canonical `https://peppertheory.vercel.app`, `sitemap.ts`, `robots.ts`, `icon.png`, `apple-icon.png`, OG/Twitter images, JSON-LD graph, 14 insights guides, `SEO-SETUP-GUIDE.md`, `SEO-AUDIT.md`, live `google0a038e6abc3bf995.html` (`73b59a3`, `a83d041`). |
+| **Jewellery 30-Day Campaign & New Year Offer** | **Done** | Integrated `Jwellery 1–3.mp4` (`preload="none"`, honest purpose labels) into `/industries/jewellery` & `/work`; added central `jewellery-campaign.ts` config, interactive 30-day calendar (`JewelleryExperience.tsx` rendered inside `beforePackagesSlot` to preserve Hero `<h1>` first & alternating light/dark rhythm), 10-step workflow, scaling table (`9/13/17` reels + `20` carousels), KPI framework, and `?bonus=new-year-audit` wired through `QuotationStudio`, `ProposalCard`, WhatsApp brief, share URL, and `/api/quotation`. |
 
 ---
 

@@ -25,9 +25,13 @@ import { MagneticButton } from "@/components/animation/MagneticButton";
 
 interface IndustryCatalogViewProps {
   industry: IndustryCatalogItem;
+  beforePackagesSlot?: React.ReactNode;
 }
 
-export function IndustryCatalogView({ industry }: IndustryCatalogViewProps) {
+export function IndustryCatalogView({
+  industry,
+  beforePackagesSlot,
+}: IndustryCatalogViewProps) {
   const isDarkHero =
     industry.mood === "architectural-dark" ||
     industry.mood === "luxury-dark" ||
@@ -420,6 +424,8 @@ export function IndustryCatalogView({ industry }: IndustryCatalogViewProps) {
           </div>
         </section>
       )}
+
+      {beforePackagesSlot}
 
       {/* 08 & 09 — Three Industry-Specific Package Cards & Comparison */}
       <section

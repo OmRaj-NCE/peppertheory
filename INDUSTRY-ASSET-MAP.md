@@ -1,7 +1,7 @@
 # PEPPER THEORY — Industry Asset Map
 
-> **Updated:** 2026-12-29  
-> **Audit note:** 6 newly uploaded industry videos were discovered in `public/assets/videos/` right before the final push (`Doctor 1.mp4`, `Real Estate 1–5.mp4`). All 6 have been binary-inspected, pushed to GitHub (`5997fbf`), and wired with click-to-load `preload="none"` playback onto `/industries/doctors` and `/industries/real-estate`. No original files were renamed, moved, overwritten, or deleted.
+> **Updated:** 2026-12-30  
+> **Audit note:** 3 newly uploaded jewellery videos (`Jwellery 1.mp4`, `Jwellery 2.mp4`, `Jwellery 3.mp4` — exact spelling preserved) were discovered in `public/assets/videos/`, visually inspected, mapped honestly to distinct marketing roles on `/industries/jewellery` and `/work`, and prepared for GitHub/Vercel deployment (~33.4 MB combined). Earlier, 6 industry videos (`Doctor 1.mp4`, `Real Estate 1–5.mp4`) were pushed (`5997fbf`) and wired onto `/industries/doctors` and `/industries/real-estate`. No original files were renamed, moved, overwritten, or deleted.
 
 ---
 
@@ -9,6 +9,9 @@
 
 | Asset File (`public/assets/videos/...`) | Res / Ratio / Dur | Size | Git Status | Wired Route |
 | --- | --- | --- | --- | --- |
+| `Jwellery 1.mp4` | 1080×1920 · 9:16 · 34.71s · 30fps | 14.51 MB | Ready to push | `/industries/jewellery` (Profile Audit demo) & `/work` |
+| `Jwellery 2.mp4` | 720×1280 · 9:16 · 12.72s · 25fps | 1.21 MB | Ready to push | `/industries/jewellery` (Catalogue/Trending hook) & `/work` |
+| `Jwellery 3.mp4` | 720×1280 · 9:16 · 46.14s · 30fps | 17.72 MB | Ready to push | `/industries/jewellery` (Showroom/Bridal walkthrough) & `/work` |
 | `Doctor 1.mp4` | 1080×1920 · 9:16 · 18.05s · 30fps | 4.09 MB | Tracked (`5997fbf`) | `/industries/doctors` (Hero player) |
 | `Real Estate 1.mp4` | 1080×1920 · 9:16 · 19.67s · 30fps | 29.58 MB | Tracked (`5997fbf`) | `/industries/real-estate` (Hero player) |
 | `Real Estate 2.mp4` | 1080×1920 · 9:16 · 38.34s · 30fps | 64.17 MB | Tracked (`5997fbf` · GitHub >50MB advisory) | `/industries/real-estate` (Gallery) |
@@ -16,7 +19,11 @@
 | `Real Estate 4.mp4` | 720×1280 · 9:16 · 6.80s · 30fps | 0.82 MB | Tracked (`5997fbf`) | `/industries/real-estate` (Gallery) |
 | `Real Estate 5.mp4` | 1080×1920 · 9:16 · 85.50s · 30fps | 21.90 MB | Tracked (`5997fbf`) | `/industries/real-estate` (Gallery) |
 
-> **Note:** Classifications are provisional based on filenames & aspect metadata; visually confirm each clip's contents before claiming any client relationship or project history.
+> **Honesty & visual inspection notes:**
+> - `Jwellery 1.mp4` depicts a fictional Instagram profile makeover (`bombayfashion`) with highlights, bio, and WhatsApp CTA — mapped as a *Profile Audit & Bio SEO Demonstration* (illustrating the New Year Audit bonus), not a jewellery client case study.
+> - `Jwellery 2.mp4` is a monochrome-to-jewel-tone 6/9-tile collage ending in a close-up drop earring portrait — mapped as *Catalogue Reel & Trending Visual Hook*.
+> - `Jwellery 3.mp4` walks through a showroom displaying `ADITYAM JEWELLERS` / `1 GRAM GOLD JEWELLERY` signage with a sparkle watermark visible around `00:06` — listed neutrally with no claimed client relationship, purity claim, or performance metric.
+> - Earlier `Doctor 1` and `Real Estate 1–5` classifications remain provisional based on filenames & aspect metadata; visually confirm before claiming any client relationship or project history.
 
 ---
 
@@ -53,8 +60,8 @@
 ## 3. Missing Industry Media (To Drop Into `public/assets/videos/` Later)
 
 None of the following industry-specific reels exist yet inside the repository:
-- **Hospitals / Doctors / Clinics:** `Hospital 1`, `Doctor 1`, `Doctor 2`
-- **Jewellery & Fashion:** macro jewellery reel, bridal/fashion lookbook reel
+- **Hospitals / Clinics:** `Hospital 1`, additional clinic walk-throughs
+- **Fashion:** bridal/fashion lookbook reel
 - **Beauty & Wellness / Fitness / Education / Automotive / Travel / Interior / Furniture / Construction / Coworking**
 
 Until those files are uploaded (and kept under GitHub's 100 MB limit or hosted on CDN), those industry pages render high-craft **art-directed typographic & optical visual compositions** matching each sector's distinct visual identity — zero stock photos, zero broken video boxes, zero invented client imagery.

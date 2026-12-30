@@ -9,6 +9,7 @@ import { buildBreadcrumbJsonLd, buildMetadata, getCanonicalBase } from "@/lib/se
 import { SITE_CONFIG } from "@/lib/site-config";
 import { IndustryCatalogView } from "@/components/sections/IndustryCatalogView";
 import { IndustryPageView } from "@/components/sections/IndustryPageView";
+import { JewelleryExperience } from "@/components/sections/JewelleryExperience";
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -81,7 +82,12 @@ export default async function IndustryDetailPage({ params }: PageProps) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <IndustryCatalogView industry={catalog} />
+        <IndustryCatalogView
+          industry={catalog}
+          beforePackagesSlot={
+            catalog.slug === "jewellery" ? <JewelleryExperience /> : undefined
+          }
+        />
       </>
     );
   }

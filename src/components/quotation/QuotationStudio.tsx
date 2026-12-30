@@ -19,6 +19,7 @@ import {
   QUOTATION_ADDONS,
   type PackageTierId,
 } from "@/data/pricing";
+import { NEW_YEAR_OFFER } from "@/data/jewellery-campaign";
 import { SERVICE_OPTIONS } from "@/lib/validation";
 import { cn } from "@/lib/utils";
 import { QuotationPreloader } from "./QuotationPreloader";
@@ -63,6 +64,8 @@ export function QuotationStudio({ initialIndustrySlug }: QuotationStudioProps) {
   const searchParams = useSearchParams();
   const urlPkg = searchParams.get("package") as PackageTierId | null;
   const urlAddons = searchParams.get("addons");
+  const urlBonus = searchParams.get("bonus");
+  const bonusRequested = urlBonus === NEW_YEAR_OFFER.slug;
 
   const defaultSlug =
     (initialIndustrySlug && getCatalogIndustryBySlug(initialIndustrySlug)
@@ -86,6 +89,11 @@ export function QuotationStudio({ initialIndustrySlug }: QuotationStudioProps) {
     () => getCatalogIndustryBySlug(industrySlug) ?? INDUSTRY_CATALOG[0],
     [industrySlug]
   );
+
+  const bonusActive =
+    NEW_YEAR_OFFER.active &&
+    bonusRequested &&
+    industry.slug === "jewellery";
 
   const [values, setValues] = useState<ProposalFormValues>({
     businessName: "",
@@ -143,6 +151,30 @@ export function QuotationStudio({ initialIndustrySlug }: QuotationStudioProps) {
       <QuotationPreloader />
 
       <div className="space-y-8">
+        {bonusActive && (
+          <div className="flex flex-col gap-3 rounded-[1.75rem] border border-[#E9B8D0]/45 bg-[#17151D] p-5 text-[#F5F0E8] sm:flex-row sm:items-center sm:justify-between print:hidden">
+            <div className="flex items-start gap-3">
+              <Sparkles
+                className="mt-0.5 h-5 w-5 shrink-0 text-[#E9B8D0]"
+                aria-hidden="true"
+              />
+              <div>
+                <p className="font-display text-xs font-bold uppercase tracking-[0.12em] text-[#E9B8D0]">
+                  New Year Bonus Selected · Eligible New Jewellery Clients
+                </p>
+                <p className="mt-1 text-xs sm:text-sm text-[#F5F0E8]/78">
+                  Includes complimentary Jewellery Brand &amp; Instagram Audit +
+                  Campaign Creative Concept. Added strategic service — standard
+                  monthly package pricing remains unchanged.
+                </p>
+              </div>
+            </div>
+            <span className="shrink-0 self-start rounded-full bg-[#C7F36B] px-3 py-1 font-display text-[0.65rem] font-bold uppercase tracking-[0.12em] text-[#17151D] sm:self-center">
+              Added Value
+            </span>
+          </div>
+        )}
+
         {/* Progress Stepper (hidden in print) */}
         <div className="overflow-x-auto pb-2 print:hidden">
           <div className="flex min-w-max items-center gap-2">
@@ -663,6 +695,7 @@ export function QuotationStudio({ initialIndustrySlug }: QuotationStudioProps) {
               industry={industry}
               packageId={packageId}
               addonIds={addonIds}
+              bonusActive={bonusActive}
               values={values}
               onPackageChange={setPackageId}
               onToggleAddon={toggleAddon}
